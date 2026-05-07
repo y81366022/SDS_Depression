@@ -1,0 +1,2890 @@
+<!DOCTYPE html>
+<!-- saved from url=(0317)https://static.coze.site/7625622126447313193-data_volume/files/%E6%89%80%E6%9C%89%E5%AF%B9%E8%AF%9D/%E4%B8%BB%E5%AF%B9%E8%AF%9D/%E6%8A%91%E9%83%81%E8%87%AA%E8%AF%84%E9%87%8F%E8%A1%A8SDS/SDS_Depression_Self_Rating_Scale.html?sign=1780664401-d770d29445-0-a58e8e806f8beb88b2870def9e5457a29ad3562dcb573108211ef6d5f11e87df -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>抑郁自评量表（SDS）心理健康测评</title>
+    <style>
+        /* ============================================
+           基础样式与CSS变量
+        ============================================ */
+        :root {
+            --primary: #6BA3A0;
+            --primary-light: #8BBFB8;
+            --primary-dark: #5A8F8C;
+            --bg-warm: #F7F5F2;
+            --bg-gradient: linear-gradient(135deg, #F7F5F2 0%, #E8F4F3 50%, #E5F0EE 100%);
+            --card: #FFFFFF;
+            --text: #3A3F47;
+            --text-light: #6B7280;
+            --text-muted: #9CA3AF;
+            --shadow: 0 4px 20px rgba(107, 163, 160, 0.1);
+            --shadow-hover: 0 8px 30px rgba(107, 163, 160, 0.15);
+            --radius: 12px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px 16px;
+            font-size: 14px;
+        }
+
+        /* ============================================
+           响应式布局
+        ============================================ */
+        @media (min-width: 768px) {
+            body {
+                padding: 24px;
+                font-size: 16px;
+            }
+            .container {
+                max-width: 700px !important;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            body {
+                padding: 32px;
+                font-size: 18px;
+            }
+            .container {
+                max-width: 800px !important;
+            }
+        }
+
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            min-height: calc(100vh - 40px);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ============================================
+           卡片样式
+        ============================================ */
+        .card {
+            background: var(--card);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 20px;
+            margin-bottom: 20px;
+            transition: var(--transition);
+        }
+
+        @media (min-width: 768px) {
+            .card {
+                padding: 28px;
+                margin-bottom: 24px;
+            }
+        }
+
+        /* ============================================
+           标题样式
+        ============================================ */
+        h1 {
+            font-size: 1.4em;
+            font-weight: 600;
+            color: var(--text);
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 1.6em;
+            }
+        }
+
+        h2 {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 16px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 0.9em;
+            margin-bottom: 24px;
+        }
+
+        /* ============================================
+           进度条
+        ============================================ */
+        .progress-container {
+            background: #E5E7EB;
+            border-radius: 10px;
+            height: 8px;
+            margin-bottom: 24px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+
+        /* ============================================
+           页面切换动画
+        ============================================ */
+        .page {
+            display: none;
+            animation: fadeSlideIn 0.3s ease;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ============================================
+           首页样式
+        ============================================ */
+        .intro-text {
+            color: var(--text-light);
+            margin-bottom: 24px;
+            font-size: 0.95em;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+
+        .radio-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .radio-option {
+            padding: 10px 18px;
+            background: #F3F4F6;
+            border: 2px solid transparent;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 0.9em;
+        }
+
+        .radio-option:hover {
+            background: var(--primary-light);
+            color: white;
+        }
+
+        .radio-option.selected {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary-dark);
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 16px 24px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-size: 1.1em;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-top: 24px;
+        }
+
+        .btn:hover:not(:disabled) {
+            background: var(--primary-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .btn:disabled {
+            background: #D1D5DB;
+            cursor: not-allowed;
+        }
+
+        /* ============================================
+           答题页面样式
+        ============================================ */
+        .question-card {
+            background: var(--card);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 24px;
+            animation: fadeSlideIn 0.3s ease;
+        }
+
+        .question-number {
+            font-size: 0.85em;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .question-text {
+            font-size: 1.05em;
+            font-weight: 500;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .question-hint {
+            font-size: 0.85em;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .option-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .option-item {
+            padding: 14px 18px;
+            background: #F9FAFB;
+            border: 2px solid #E5E7EB;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .option-item:hover {
+            border-color: var(--primary);
+            background: #F0FDFB;
+            transform: scale(1.02);
+        }
+
+        .option-item.selected {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+            transform: scale(1.02);
+        }
+
+        .option-item span {
+            display: block;
+            font-size: 0.95em;
+        }
+
+        .option-item small {
+            display: block;
+            font-size: 0.75em;
+            opacity: 0.8;
+            margin-top: 4px;
+        }
+
+        /* ============================================
+           结果页样式
+        ============================================ */
+        .result-header {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .result-score {
+            font-size: 3em;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 16px 0;
+        }
+
+        .result-grade {
+            display: inline-block;
+            padding: 8px 24px;
+            background: var(--primary);
+            color: white;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        /* 评分范围对照表 */
+        .score-range {
+            background: #F9FAFB;
+            border-radius: var(--radius);
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .score-range h3 {
+            font-size: 1em;
+            color: var(--text);
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        .range-bar {
+            position: relative;
+            height: 40px;
+            background: #E5E7EB;
+            border-radius: 20px;
+            overflow: visible;
+            margin: 20px 0;
+        }
+
+        .range-segment {
+            position: absolute;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.7em;
+            font-weight: 500;
+        }
+
+        .range-segment:nth-child(1) { left: 0; width: 33%; background: #6BA3A0; border-radius: 20px 0 0 20px; }
+        .range-segment:nth-child(2) { left: 33%; width: 10%; background: #8BBFB8; }
+        .range-segment:nth-child(3) { left: 43%; width: 10%; background: #A8D4D0; }
+        .range-segment:nth-child(4) { left: 53%; width: 47%; background: #C5E4E2; border-radius: 0 20px 20px 0; }
+
+        .score-marker {
+            position: absolute;
+            top: -8px;
+            width: 20px;
+            height: 56px;
+            background: #E74C3C;
+            border-radius: 10px;
+            transform: translateX(-50%);
+            box-shadow: 0 2px 10px rgba(231, 76, 60, 0.4);
+            z-index: 10;
+            transition: left 1s ease;
+        }
+
+        .score-marker::after {
+            content: '▼';
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #E74C3C;
+            font-size: 14px;
+        }
+
+        .range-labels {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.75em;
+            color: var(--text-light);
+            margin-top: 8px;
+        }
+
+        .range-legend {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.8em;
+        }
+
+        .legend-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .legend-item.highlight .legend-dot {
+            box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.3);
+        }
+
+        .legend-item.highlight {
+            font-weight: 600;
+        }
+
+        /* 雷达图容器 */
+        .radar-container {
+            display: flex;
+            justify-content: center;
+            margin: 24px 0;
+        }
+
+        .result-section {
+            margin: 24px 0;
+            padding: 20px;
+            background: #F9FAFB;
+            border-radius: var(--radius);
+        }
+
+        .result-section h3 {
+            font-size: 1.1em;
+            color: var(--primary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .result-section p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        /* 详细建议区块 */
+        .detailed-suggestion {
+            margin: 24px 0;
+            padding: 20px;
+            background: #F9FAFB;
+            border-radius: var(--radius);
+            border-left: 4px solid var(--primary);
+        }
+
+        .detailed-suggestion h4 {
+            font-size: 1em;
+            color: var(--text);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .detailed-suggestion p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+
+        .detailed-suggestion ul {
+            color: var(--text-light);
+            line-height: 1.8;
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
+
+        .detailed-suggestion li {
+            margin-bottom: 8px;
+        }
+
+        /* 维度得分展示 */
+        .dimension-score {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 16px;
+            background: white;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .dimension-name {
+            font-weight: 500;
+            color: var(--text);
+        }
+
+        .dimension-value {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 1.1em;
+        }
+
+        /* 建议列表 */
+        .suggestion-list {
+            list-style: none;
+        }
+
+        .suggestion-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid #E5E7EB;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .suggestion-list li:last-child {
+            border-bottom: none;
+        }
+
+        .suggestion-icon {
+            color: var(--primary);
+            font-size: 1.2em;
+            flex-shrink: 0;
+        }
+
+        /* 温馨结语 */
+        .warm-conclusion {
+            text-align: center;
+            padding: 24px;
+            background: linear-gradient(135deg, #E8F4F3 0%, #D1ECE9 100%);
+            border-radius: var(--radius);
+            margin: 24px 0;
+            color: var(--text);
+            line-height: 1.9;
+        }
+
+        /* 免责声明 */
+        .disclaimer {
+            margin-top: 24px;
+            padding: 16px;
+            background: #FEF2F2;
+            border-radius: var(--radius);
+            border-left: 4px solid #EF4444;
+        }
+
+        .disclaimer p {
+            color: #DC2626;
+            font-size: 0.85em;
+            line-height: 1.7;
+        }
+
+        .hotline {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #FECACA;
+            color: #B91C1C;
+            font-weight: 600;
+        }
+
+        /* ============================================
+           按钮组
+        ============================================ */
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .btn-secondary {
+            flex: 1;
+            padding: 14px 20px;
+            background: #F3F4F6;
+            color: var(--text);
+            border: none;
+            border-radius: var(--radius);
+            font-size: 1em;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-secondary:hover {
+            background: #E5E7EB;
+        }
+
+        .btn-restart {
+            flex: 1;
+            padding: 14px 20px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-size: 1em;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-restart:hover {
+            background: var(--primary-light);
+        }
+
+        /* ============================================
+           加载动画
+        ============================================ */
+        .loading {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid var(--primary-light);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .loading-text {
+            margin-top: 20px;
+            color: var(--text-light);
+        }
+
+        /* ============================================
+           辅助类
+        ============================================ */
+        .text-center { text-align: center; }
+        .mt-4 { margin-top: 16px; }
+        .mb-4 { margin-bottom: 16px; }
+        .hidden { display: none !important; }
+        .highlight-text {
+            color: var(--primary);
+            font-weight: 600;
+        }
+        
+        /* 青少年提示框样式 */
+        .teen-notice {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
+            border-radius: 12px;
+            padding: 16px;
+            margin: 16px 0;
+            border-left: 4px solid #F59E0B;
+        }
+        
+        .teen-notice-icon {
+            font-size: 1.8em;
+            flex-shrink: 0;
+        }
+        
+        .teen-notice-text {
+            color: #92400E;
+            font-size: 0.9em;
+            line-height: 1.7;
+        }
+        
+        .teen-notice-highlight {
+            color: #B45309;
+            font-weight: 600;
+        }
+        
+        /* 12-14岁特别提示框 */
+        .young-teen-tip {
+            background: linear-gradient(135deg, #DBEAFE 0%, #BFDBFE 100%);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 24px;
+            border-left: 4px solid #3B82F6;
+            color: #1E40AF;
+            line-height: 1.8;
+        }
+        
+        .young-teen-tip-title {
+            font-size: 1.1em;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        
+        /* 青少年热线高亮 */
+        .teen-hotline {
+            background: #FEF2F2;
+            border-radius: 8px;
+            padding: 12px;
+            margin: 12px 0;
+            border-left: 4px solid #EF4444;
+        }
+        
+        .teen-hotline p {
+            color: #DC2626 !important;
+            font-weight: 600;
+            margin: 0 !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 首页 -->
+        <div id="page-home" class="page active">
+            <div class="card">
+                <h1>🌿 抑郁自评量表（SDS）</h1>
+                <p class="subtitle">专业心理健康测评 · 温暖陪伴每一刻</p>
+
+                <p class="intro-text">
+                    亲爱的朋友，你好。这是一份专业而温暖的心理健康测评工具，旨在帮助你更了解自己的情绪状态。无论你正在经历什么，能迈出这一步，本身就是一种勇敢。
+                </p>
+
+                <p class="intro-text">
+                    <strong>关于本测评：</strong><br>
+                    • 基于国际通用的抑郁自评量表（SDS）<br>
+                    • 包含20道核心题目 + 根据你的情况定制的附加题目<br>
+                    • 约需5-10分钟完成<br>
+                    • 完全匿名，数据仅存储于本地设备
+                </p>
+
+                <p class="intro-text">
+                    <strong>温馨提示：</strong>测评结果仅供参考，不作为诊断依据。若感到困扰，请寻求专业帮助。
+                </p>
+
+                <h2>📋 请先完成基本信息</h2>
+
+                <div class="form-group">
+                    <label>① 性别</label>
+                    <div class="radio-group" data-field="gender">
+                        <div class="radio-option" data-value="male">👨 男士</div>
+                        <div class="radio-option" data-value="female">👩 女士</div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>② 年龄段</label>
+                    <div class="radio-group" data-field="age">
+                        <div class="radio-option" data-value="12-14">12-14岁</div>
+                        <div class="radio-option" data-value="15-17">15-17岁</div>
+                        <div class="radio-option" data-value="18-25">18-25岁</div>
+                        <div class="radio-option" data-value="26-35">26-35岁</div>
+                        <div class="radio-option" data-value="36-45">36-45岁</div>
+                        <div class="radio-option" data-value="46-55">46-55岁</div>
+                        <div class="radio-option" data-value="56+">56岁及以上</div>
+                    </div>
+                </div>
+                
+                <!-- 青少年提示框 -->
+                <div id="teen-notice" class="teen-notice hidden">
+                    <div class="teen-notice-icon">👦</div>
+                    <div class="teen-notice-text">
+                        <strong>本测评适用于12岁以上青少年</strong><br>
+                        测评结果仅供参考，不作为诊断依据<br>
+                        <span class="teen-notice-highlight">12-14岁建议在家长陪同下完成</span>
+                    </div>
+                </div>
+
+                <div class="form-group" id="occupation-adult-group">
+                    <label>③ 职业类型</label>
+                    <div class="radio-group" data-field="occupation">
+                        <div class="radio-option" data-value="student">🎓 学生</div>
+                        <div class="radio-option" data-value="enterprise">🏢 企业职员</div>
+                        <div class="radio-option" data-value="government">🏛️ 公务员</div>
+                        <div class="radio-option" data-value="freelance">💻 自由职业</div>
+                        <div class="radio-option" data-value="business">🧰 个体经营</div>
+                        <div class="radio-option" data-value="retired">🌅 退休</div>
+                        <div class="radio-option" data-value="other">📌 其他</div>
+                    </div>
+                </div>
+                
+                <div class="form-group hidden" id="occupation-teen-group">
+                    <label>③ 在读年级</label>
+                    <div class="radio-group" data-field="occupation">
+                        <div class="radio-option" data-value="middle">📚 初中生</div>
+                        <div class="radio-option" data-value="high">📖 高中生</div>
+                        <div class="radio-option" data-value="college">🎓 大学生</div>
+                    </div>
+                </div>
+
+                <div class="form-group" id="education-adult-group">
+                    <label>④ 学历</label>
+                    <div class="radio-group" data-field="education">
+                        <div class="radio-option" data-value="middle">初中及以下</div>
+                        <div class="radio-option" data-value="high">高中</div>
+                        <div class="radio-option" data-value="associate">大专</div>
+                        <div class="radio-option" data-value="bachelor">本科</div>
+                        <div class="radio-option" data-value="master+">硕士及以上</div>
+                    </div>
+                </div>
+                
+                <div class="form-group hidden" id="education-teen-group">
+                    <label>④ 年级</label>
+                    <div class="radio-group" data-field="education">
+                        <div class="radio-option" data-value="middlesch">初一/初二/初三</div>
+                        <div class="radio-option" data-value="highsch">高一/高二/高三</div>
+                        <div class="radio-option" data-value="freshman">大一/大二</div>
+                    </div>
+                </div>
+
+                <button id="btn-start" class="btn" disabled="">开始测评</button>
+            </div>
+        </div>
+
+        <!-- 答题页 -->
+        <div id="page-question" class="page">
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="question-card" id="question-card">
+                <div class="question-number" id="question-number"></div>
+                <div class="question-text" id="question-text"></div>
+                <div class="question-hint" id="question-hint"></div>
+                <div class="option-list" id="option-list"></div>
+            </div>
+        </div>
+
+        <!-- 加载页 -->
+        <div id="page-loading" class="page">
+            <div class="card">
+                <div class="loading">
+                    <div class="loading-spinner"></div>
+                    <p class="loading-text">正在分析你的答案...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 结果页 -->
+        <div id="page-result" class="page">
+            <!-- 12-14岁特别提示 -->
+            <div id="young-teen-tip" class="card hidden">
+                <div class="young-teen-tip">
+                    <div class="young-teen-tip-title">👦 温馨提示</div>
+                    如果你现在感到很难受，请告诉身边的大人——爸爸妈妈、老师、或者拨打<strong>12355</strong>，都会有人帮助你。你不需要一个人面对。
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="result-header">
+                    <h1>✨ 测评报告</h1>
+                    <div class="result-score" id="result-score"></div>
+                    <div class="result-grade" id="result-grade"></div>
+                    <p id="result-subtitle"></p>
+                </div>
+
+                <!-- 评分范围对照 -->
+                <div class="score-range">
+                    <h3>📊 评分范围对照</h3>
+                    <div class="range-bar" id="range-bar">
+                        <div class="range-segment"><span>正常</span></div>
+                        <div class="range-segment"><span>轻度</span></div>
+                        <div class="range-segment"><span>中度</span></div>
+                        <div class="range-segment"><span>重度</span></div>
+                        <div class="score-marker" id="score-marker"></div>
+                    </div>
+                    <div class="range-labels">
+                        <span>25分</span>
+                        <span>53分</span>
+                        <span>63分</span>
+                        <span>73分</span>
+                        <span>100分</span>
+                    </div>
+                    <div class="range-legend" id="range-legend"></div>
+                </div>
+            </div>
+
+            <!-- 精准定性 -->
+            <div class="card">
+                <div class="result-section">
+                    <h3>📋 总分与等级</h3>
+                    <p id="result-score-detail"></p>
+                </div>
+
+                <div class="result-section">
+                    <h3>🎯 精准定性</h3>
+                    <p id="result-qualification"></p>
+                </div>
+            </div>
+
+            <!-- 维度分析 -->
+            <div class="card">
+                <h2>🧠 维度分析</h2>
+                <div class="radar-container">
+                    <svg id="radar-chart" width="280" height="280" viewBox="0 0 280 280"></svg>
+                </div>
+
+                <div id="dimension-scores-detail"></div>
+            </div>
+
+            <!-- 医疗级建议 -->
+            <div class="card">
+                <h2>💡 医疗级建议</h2>
+                <div id="detailed-suggestions"></div>
+            </div>
+
+            <!-- 分级应对方案 -->
+            <div class="card">
+                <div class="result-section">
+                    <h3>🎯 分级应对方案</h3>
+                    <p id="result-action-plan"></p>
+                </div>
+            </div>
+
+            <!-- 温馨结语 -->
+            <div class="card">
+                <div class="warm-conclusion" id="warm-conclusion"></div>
+            </div>
+
+            <!-- 免责声明 -->
+            <div class="disclaimer">
+                <p><strong>⚠️ 重要声明：</strong>本测评仅用于大众心理健康自我筛查与参考，不属于临床医学诊断工具，不可作为焦虑症、抑郁症、双相情感障碍等精神类疾病的确诊、评估依据。若长期情绪低落、焦虑失眠、躯体不适，请前往正规医院心理科或精神科进行专业检查与诊疗。</p>
+                <p class="hotline">📞 全国心理援助热线：010-82951332、400-161-9995</p>
+                <div id="teen-hotline-section" class="teen-hotline hidden">
+                    <p>📞 青少年心理援助热线：12355（全国统一）</p>
+                </div>
+            </div>
+
+            <div class="btn-group">
+                <button class="btn-secondary" onclick="window.scrollTo(0, 0)">↑ 返回顶部</button>
+                <button class="btn-restart" onclick="restartTest()">🔄 重新测评</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* ============================================
+           SDS核心20题（标准量表）
+        ============================================ */
+        const SDS_CORE_QUESTIONS = [
+            // 正向计分题（1-4分）
+            { id: 's1', text: '我觉得闷闷不乐，情绪低沉', dimension: 'emotion', hint: '最近一周，这种感觉出现的频率是？', reverse: false, optionType: 'frequency' },
+            { id: 's2', text: '我觉得一天中早晨最差', dimension: 'emotion', hint: '早晨起来的心情通常是怎样的？', reverse: false, optionType: 'frequency' },
+            { id: 's3', text: '我一阵阵哭出来或想哭', dimension: 'emotion', hint: '近期是否有想哭的冲动或实际哭泣？', reverse: false, optionType: 'frequency' },
+            { id: 's4', text: '我晚上睡眠不好', dimension: 'physical', hint: '睡眠质量如何？入睡困难或容易醒来？', reverse: false, optionType: 'frequency' },
+            { id: 's5', text: '我吃的比平时少', dimension: 'physical', hint: '食欲是否有明显变化？', reverse: false, optionType: 'frequency' },
+            { id: 's6', text: '我的性功能/性欲减退', dimension: 'physical', hint: '这方面是否感到困扰？', reverse: false, optionType: 'frequency' },
+            { id: 's7', text: '我觉得比平时容易激动', dimension: 'behavior', hint: '是否比以前更容易烦躁或发脾气？', reverse: false, optionType: 'frequency' },
+            { id: 's8', text: '我觉得做什么事都没有意思', dimension: 'cognition', hint: '对原本感兴趣的事情还感兴趣吗？', reverse: false, optionType: 'frequency' },
+            { id: 's9', text: '我觉得将来没有什么希望', dimension: 'cognition', hint: '对未来的看法是否变得悲观？', reverse: false, optionType: 'frequency' },
+            { id: 's10', text: '我觉得平常感兴趣的事现在不再感兴趣', dimension: 'cognition', hint: '曾经喜欢的事物还能带来快乐吗？', reverse: false, optionType: 'frequency' },
+            { id: 's11', text: '我觉得脑子变慢了', dimension: 'cognition', hint: '思考问题是否感觉不如从前敏捷？', reverse: false, optionType: 'frequency' },
+            { id: 's12', text: '我觉得自己没有什么价值', dimension: 'cognition', hint: '是否经常觉得自己不够好或没有用？', reverse: false, optionType: 'frequency' },
+            { id: 's13', text: '我感到孤独', dimension: 'emotion', hint: '是否经常感到没有人理解或陪伴自己？', reverse: false, optionType: 'frequency' },
+            { id: 's14', text: '我觉得人们对我不再友好', dimension: 'behavior', hint: '是否感觉周围人的态度有变化？', reverse: false, optionType: 'frequency' },
+            { id: 's15', text: '我对生活感到失望', dimension: 'emotion', hint: '对目前的生活状态满意吗？', reverse: false, optionType: 'frequency' },
+            // 反向计分题（4-1分）
+            { id: 's16', text: '我觉得一天中早晨最好', dimension: 'emotion', hint: '通常什么时候精神状态最佳？', reverse: true, optionType: 'frequency' },
+            { id: 's17', text: '我觉得吃得跟平时一样多', dimension: 'physical', hint: '饮食习惯是否维持正常？', reverse: true, optionType: 'frequency' },
+            { id: 's18', text: '我觉得与异性接触时和以往一样愉快', dimension: 'behavior', hint: '社交活动是否还让你感到愉悦？', reverse: true, optionType: 'frequency' },
+            { id: 's19', text: '我觉得我的脑子还和以前一样清醒', dimension: 'cognition', hint: '记忆力和注意力是否保持正常？', reverse: true, optionType: 'frequency' },
+            { id: 's20', text: '我觉得经常做的事情并不困难', dimension: 'behavior', hint: '完成日常事务是否感觉吃力？', reverse: true, optionType: 'frequency' }
+        ];
+
+        /* ============================================
+           青少年适配题目（用于替换不适合青少年的SDS题目）
+        ============================================ */
+        const TEEN_REPLACEMENTS = {
+            // 年龄<=17岁时替换第6题
+            s6_teen: { id: 's6', text: '我对以前喜欢的事情提不起兴趣了', dimension: 'cognition', hint: '曾经喜欢的事物，现在还让你开心吗？', reverse: false, optionType: 'frequency' },
+            // 年龄<=14岁时替换第18题
+            s18_teen: { id: 's18', text: '我觉得和朋友在一起时和以往一样开心', dimension: 'behavior', hint: '和朋友相处时还感到愉快吗？', reverse: true, optionType: 'frequency' }
+        };
+
+        /* ============================================
+           青少年专属附加题库
+        ============================================ */
+        const TEENAGER_QUESTIONS = [
+            { id: 'tn1', text: '我害怕去学校', dimension: 'emotion', tags: ['teenager'], hint: '学校是否让你感到恐惧或焦虑？', reverse: false, optionType: 'frequency' },
+            { id: 'tn2', text: '我觉得老师和同学不喜欢我', dimension: 'cognition', tags: ['teenager'], hint: '在学校是否感到被孤立或不被理解？', reverse: false, optionType: 'agreement' },
+            { id: 'tn3', text: '父母总是拿我和别人比较', dimension: 'emotion', tags: ['teenager'], hint: '父母的期望是否让你感到压力很大？', reverse: false, optionType: 'agreement' },
+            { id: 'tn4', text: '我在网上被人说过难听的话', dimension: 'behavior', tags: ['teenager'], hint: '是否遭遇过网络欺凌或网络暴力？', reverse: false, optionType: 'frequency' },
+            { id: 'tn5', text: '我觉得自己长得很不好看', dimension: 'cognition', tags: ['teenager'], hint: '外貌焦虑是否困扰着你？', reverse: false, optionType: 'agreement' },
+            { id: 'tn6', text: '我很难集中注意力学习', dimension: 'cognition', tags: ['teenager'], hint: '上课或做作业时是否经常走神？', reverse: false, optionType: 'frequency' },
+            { id: 'tn7', text: '我常常觉得没人真正理解我', dimension: 'emotion', tags: ['teenager'], hint: '是否感到孤独，没有人真正懂你？', reverse: false, optionType: 'agreement' },
+            { id: 'tn8', text: '我在班级里没什么朋友', dimension: 'behavior', tags: ['teenager'], hint: '是否感到被排斥或缺少社交？', reverse: false, optionType: 'agreement' },
+            { id: 'tn9', text: '父母吵架让我很害怕', dimension: 'emotion', tags: ['teenager'], hint: '家庭矛盾是否影响你的情绪？', reverse: false, optionType: 'frequency' },
+            { id: 'tn10', text: '我担心考不上好的学校', dimension: 'cognition', tags: ['teenager'], hint: '升学压力是否让你感到焦虑？', reverse: false, optionType: 'frequency' }
+        ];
+
+        /* ============================================
+           差异化附加题库（按人群标签分类）
+        ============================================ */
+        const ADDITIONAL_QUESTIONS = [
+            // 职场人群标签 (workplace)
+            { id: 'w1', text: '我对工作感到疲惫，提不起劲', dimension: 'emotion', tags: ['workplace'], hint: '工作中的精力和热情是否明显下降？', reverse: false, optionType: 'frequency' },
+            { id: 'w2', text: '我担心工作表现不够好而被批评', dimension: 'cognition', tags: ['workplace'], hint: '对领导的评价是否感到焦虑？', reverse: false, optionType: 'frequency' },
+            { id: 'w3', text: '上下班通勤让我感到烦躁和疲惫', dimension: 'physical', tags: ['workplace'], hint: '长时间的通勤是否影响你的情绪？', reverse: false, optionType: 'frequency' },
+            { id: 'w4', text: '我需要在工作中维持良好的社交形象，这让我很累', dimension: 'behavior', tags: ['workplace', 'female'], hint: '职场人际是否消耗你很多精力？', reverse: false, optionType: 'agreement' },
+            { id: 'w5', text: '加班让我没有时间休息和放松', dimension: 'physical', tags: ['workplace'], hint: '工作时长是否严重挤压了你的生活？', reverse: false, optionType: 'agreement' },
+            { id: 'w6', text: '我担心自己无法晋升或被取代', dimension: 'cognition', tags: ['workplace', 'male'], hint: '职业发展是否让你感到焦虑？', reverse: false, optionType: 'frequency' },
+            { id: 'w7', text: '我觉得现在的工作没有意义', dimension: 'cognition', tags: ['workplace', 'high_edu'], hint: '工作是否让你觉得有价值感？', reverse: false, optionType: 'agreement' },
+            { id: 'w8', text: '我与同事或领导之间存在难以调和的矛盾', dimension: 'behavior', tags: ['workplace'], hint: '工作中的人际关系是否让你困扰？', reverse: false, optionType: 'agreement' },
+
+            // 学生标签 (student)
+            { id: 'st1', text: '我非常担心考试和成绩', dimension: 'emotion', tags: ['student'], hint: '考试是否带给你很大的心理压力？', reverse: false, optionType: 'frequency' },
+            { id: 'st2', text: '我总是忍不住和同学比较，觉得自己不够好', dimension: 'cognition', tags: ['student', 'female'], hint: '同辈竞争是否影响你的自我评价？', reverse: false, optionType: 'agreement' },
+            { id: 'st3', text: '我对未来的职业和发展方向感到迷茫', dimension: 'cognition', tags: ['student', 'high_edu'], hint: '毕业后要做什么，你是否有清晰的想法？', reverse: false, optionType: 'agreement' },
+            { id: 'st4', text: '我担心无法达到老师或家长的期望', dimension: 'emotion', tags: ['student', 'female'], hint: '外界的期待是否让你感到沉重？', reverse: false, optionType: 'agreement' },
+            { id: 'st5', text: '我在人际交往中感到紧张和不安', dimension: 'behavior', tags: ['student'], hint: '社交场合是否让你感到不自在？', reverse: false, optionType: 'frequency' },
+            { id: 'st6', text: '我觉得自己的能力配不上现在的学校或专业', dimension: 'cognition', tags: ['student', 'high_edu'], hint: '是否存在「冒充者综合征」式的自我怀疑？', reverse: false, optionType: 'agreement' },
+            { id: 'st7', text: '我无法很好地管理时间，总是在拖延', dimension: 'behavior', tags: ['student'], hint: '拖延是否影响了你的学习和生活？', reverse: false, optionType: 'frequency' },
+            { id: 'st8', text: '面对学业竞争，我感到焦虑和无力', dimension: 'emotion', tags: ['student', 'high_edu'], hint: '内卷的环境是否让你喘不过气？', reverse: false, optionType: 'frequency' },
+
+            // 女性标签 (female)
+            { id: 'f1', text: '在生理期前后，我的情绪波动很大', dimension: 'emotion', tags: ['female'], hint: '是否在特定时期情绪特别不稳定？', reverse: false, optionType: 'frequency' },
+            { id: 'f2', text: '我对自己的身材和外貌不满意', dimension: 'cognition', tags: ['female', 'student'], hint: '外貌焦虑是否困扰着你？', reverse: false, optionType: 'agreement' },
+            { id: 'f3', text: '我需要平衡工作、家庭和自我，感到精疲力竭', dimension: 'physical', tags: ['female', 'workplace'], hint: '多重角色是否让你力不从心？', reverse: false, optionType: 'agreement' },
+            { id: 'f4', text: '照顾孩子让我感到焦虑和疲惫', dimension: 'emotion', tags: ['female'], hint: '育儿压力是否影响了你的情绪？', reverse: false, optionType: 'frequency' },
+            { id: 'f5', text: '我和伴侣之间存在沟通或亲密问题', dimension: 'behavior', tags: ['female'], hint: '亲密关系是否让你感到困扰？', reverse: false, optionType: 'agreement' },
+            { id: 'f6', text: '我觉得在职场中需要比男性更努力才能被认可', dimension: 'cognition', tags: ['female', 'workplace'], hint: '职场的性别差异是否让你感到不公平？', reverse: false, optionType: 'agreement' },
+            { id: 'f7', text: '我经常情绪过载，不知道如何释放', dimension: 'emotion', tags: ['female'], hint: '情绪积累是否让你感到难以承受？', reverse: false, optionType: 'frequency' },
+            { id: 'f8', text: '看到社交媒体上的「完美生活」，我感到自卑', dimension: 'cognition', tags: ['female', 'student'], hint: '社交媒体是否加剧了你的焦虑？', reverse: false, optionType: 'frequency' },
+
+            // 男性标签 (male)
+            { id: 'm1', text: '我觉得男人不应该轻易表达脆弱和情绪', dimension: 'behavior', tags: ['male'], hint: '你是否压抑着自己的情感表达？', reverse: false, optionType: 'agreement' },
+            { id: 'm2', text: '我担心无法承担家庭的经济责任', dimension: 'cognition', tags: ['male', 'workplace'], hint: '经济压力是否让你感到焦虑？', reverse: false, optionType: 'frequency' },
+            { id: 'm3', text: '我对自己的成就感到不满足，总觉得不够好', dimension: 'cognition', tags: ['male', 'high_edu'], hint: '成就感是否总是难以满足？', reverse: false, optionType: 'agreement' },
+            { id: 'm4', text: '我忽略了自己的身体健康', dimension: 'physical', tags: ['male', 'workplace'], hint: '是否忽视了运动和体检？', reverse: false, optionType: 'agreement' },
+            { id: 'm5', text: '我和朋友之间的联系越来越少', dimension: 'behavior', tags: ['male', 'freelance'], hint: '社交圈是否在逐渐缩小？', reverse: false, optionType: 'agreement' },
+            { id: 'm6', text: '我害怕在别人面前表现软弱或失败', dimension: 'cognition', tags: ['male'], hint: '"面子"是否让你感到很大压力？', reverse: false, optionType: 'agreement' },
+            { id: 'm7', text: '我感到中年危机，不知道人生下半场的意义', dimension: 'cognition', tags: ['male'], hint: '是否对人生的意义产生过质疑？', reverse: false, optionType: 'agreement' },
+            { id: 'm8', text: '我容易因为小事而愤怒或烦躁', dimension: 'behavior', tags: ['male'], hint: '情绪控制是否变得困难？', reverse: false, optionType: 'frequency' },
+
+            // 中老年标签 (elderly)
+            { id: 'e1', text: '退休后，我感到生活失去了方向', dimension: 'cognition', tags: ['elderly'], hint: '退休后的生活是否让你感到空虚？', reverse: false, optionType: 'agreement' },
+            { id: 'e2', text: '子女不在身边，我常常感到孤独', dimension: 'emotion', tags: ['elderly'], hint: '空巢生活是否让你感到失落？', reverse: false, optionType: 'frequency' },
+            { id: 'e3', text: '我担心自己的身体出现大问题', dimension: 'emotion', tags: ['elderly'], hint: '健康焦虑是否影响你的心情？', reverse: false, optionType: 'frequency' },
+            { id: 'e4', text: '我和年轻一代在观念上很难沟通', dimension: 'behavior', tags: ['elderly'], hint: '代际差异是否让你感到隔阂？', reverse: false, optionType: 'agreement' },
+            { id: 'e5', text: '我担心自己的记忆力在衰退', dimension: 'cognition', tags: ['elderly'], hint: '记忆问题是否让你担忧？', reverse: false, optionType: 'frequency' },
+            { id: 'e6', text: '我的社交活动越来越少', dimension: 'behavior', tags: ['elderly'], hint: '社交圈是否在逐渐缩小？', reverse: false, optionType: 'agreement' },
+            { id: 'e7', text: '我觉得自己越来越没有价值了', dimension: 'cognition', tags: ['elderly', 'male'], hint: '是否感到被需要的感觉减少了？', reverse: false, optionType: 'agreement' },
+            { id: 'e8', text: '我晚上经常睡不着或早醒', dimension: 'physical', tags: ['elderly'], hint: '睡眠问题是否困扰着你？', reverse: false, optionType: 'frequency' },
+
+            // 高学历标签 (high_edu)
+            { id: 'he1', text: '我对自己有很高的要求，难以接受不完美', dimension: 'cognition', tags: ['high_edu', 'student'], hint: '完美主义是否让你活得很累？', reverse: false, optionType: 'agreement' },
+            { id: 'he2', text: '我知道很多道理，但依然感到焦虑', dimension: 'emotion', tags: ['high_edu'], hint: '知识是否反而加重了你的焦虑？', reverse: false, optionType: 'agreement' },
+            { id: 'he3', text: '现实和我曾经的期望差距很大', dimension: 'cognition', tags: ['high_edu', 'male'], hint: '是否感到理想与现实的落差？', reverse: false, optionType: 'agreement' },
+            { id: 'he4', text: '我觉得自己在一个很卷的环境里', dimension: 'emotion', tags: ['high_edu', 'workplace', 'student'], hint: '内卷是否让你感到疲惫？', reverse: false, optionType: 'agreement' },
+            { id: 'he5', text: '我担心自己的学历没有发挥出应有的价值', dimension: 'cognition', tags: ['high_edu', 'male', 'female'], hint: '是否存在怀才不遇的感觉？', reverse: false, optionType: 'agreement' },
+            { id: 'he6', text: '我很难放松，总觉得要继续学习或工作', dimension: 'behavior', tags: ['high_edu', 'student'], hint: '休息是否让你感到愧疚？', reverse: false, optionType: 'agreement' },
+            { id: 'he7', text: '我对自己的人生选择感到后悔', dimension: 'cognition', tags: ['high_edu', 'male'], hint: '是否常常回想「如果当时」？', reverse: false, optionType: 'agreement' },
+            { id: 'he8', text: '我身边的人都很优秀，让我感到压力很大', dimension: 'emotion', tags: ['high_edu', 'student'], hint: 'peer pressure是否让你喘不过气？', reverse: false, optionType: 'agreement' },
+
+            // 自由职业标签 (freelance)
+            { id: 'fl1', text: '我的收入不稳定，让我感到焦虑', dimension: 'emotion', tags: ['freelance', 'male'], hint: '经济来源是否让你感到不安？', reverse: false, optionType: 'frequency' },
+            { id: 'fl2', text: '我很难自律地安排工作和休息时间', dimension: 'behavior', tags: ['freelance', 'student'], hint: '自我管理是否让你感到困扰？', reverse: false, optionType: 'agreement' },
+            { id: 'fl3', text: '我缺少同事和朋友，感到很孤独', dimension: 'emotion', tags: ['freelance', 'male'], hint: '独自工作是否让你感到隔离？', reverse: false, optionType: 'agreement' },
+            { id: 'fl4', text: '工作和生活的边界模糊，让我疲惫', dimension: 'physical', tags: ['freelance', 'workplace'], hint: '是否难以区分工作和生活？', reverse: false, optionType: 'agreement' },
+            { id: 'fl5', text: '我担心客户不满意我的工作', dimension: 'cognition', tags: ['freelance', 'business'], hint: '对服务质量的焦虑是否影响了你？', reverse: false, optionType: 'frequency' },
+            { id: 'fl6', text: '我需要一个人完成所有事，感到孤立无援', dimension: 'emotion', tags: ['freelance'], hint: '缺乏支持系统是否让你感到无力？', reverse: false, optionType: 'agreement' },
+            { id: 'fl7', text: '自由职业让我缺乏安全感和归属感', dimension: 'cognition', tags: ['freelance'], hint: '是否羡慕稳定的上班族生活？', reverse: false, optionType: 'agreement' },
+            { id: 'fl8', text: '我很难拒绝客户的要求，导致过度工作', dimension: 'behavior', tags: ['freelance', 'female'], hint: '是否因为不会拒绝而超负荷工作？', reverse: false, optionType: 'agreement' }
+        ];
+
+        /* ============================================
+           选项配置
+        ============================================ */
+        // 频率选项（用于SDS核心题和部分频率类附加题）
+const FREQUENCY_OPTIONS = [
+    { value: 1, text: '没有或很少时间', subtext: '过去一周内出现少于1天' },
+    { value: 2, text: '小部分时间', subtext: '过去一周内出现1-2天' },
+    { value: 3, text: '相当多时间', subtext: '过去一周内出现3-4天' },
+    { value: 4, text: '绝大部分或全部时间', subtext: '过去一周内出现5-7天' }
+];
+
+// 认同选项（用于状态/认同类附加题）
+const AGREEMENT_OPTIONS = [
+    { value: 1, text: '完全不符合', subtext: '跟我的情况完全不一样' },
+    { value: 2, text: '比较不符合', subtext: '跟我有些不一样' },
+    { value: 3, text: '比较符合', subtext: '跟我有些像' },
+    { value: 4, text: '完全符合', subtext: '说的就是我' }
+];
+
+        /* ============================================
+           全局状态
+        ============================================ */
+        let userProfile = {
+            gender: null,
+            age: null,
+            occupation: null,
+            education: null
+        };
+        let allQuestions = [];
+        let currentIndex = 0;
+        let answers = {};
+        let dimensionScores = {
+            emotion: 0,
+            physical: 0,
+            cognition: 0,
+            behavior: 0
+        };
+
+        /* ============================================
+           工具函数
+        ============================================ */
+        // 根据用户画像获取标签
+        function getUserTags() {
+            const tags = [];
+
+            // 职业标签
+            if (userProfile.occupation === 'student') tags.push('student');
+            if (userProfile.occupation === 'freelance') tags.push('freelance');
+            if (['enterprise', 'government', 'business'].includes(userProfile.occupation)) tags.push('workplace');
+            
+            // 青少年标签
+            if (['12-14', '15-17'].includes(userProfile.age)) tags.push('teenager');
+            if (userProfile.occupation === 'middle') tags.push('teenager', 'middle_school');
+            if (userProfile.occupation === 'high') tags.push('teenager', 'high_school');
+            if (userProfile.occupation === 'college') tags.push('teenager', 'college');
+
+            // 性别标签
+            if (userProfile.gender === 'female') tags.push('female');
+            if (userProfile.gender === 'male') tags.push('male');
+
+            // 年龄标签
+            if (['56+'].includes(userProfile.age)) tags.push('elderly');
+            if (['12-14'].includes(userProfile.age)) tags.push('young_teen');
+            if (['15-17'].includes(userProfile.age)) tags.push('older_teen');
+
+            // 学历标签
+            if (['master+', 'bachelor'].includes(userProfile.education)) tags.push('high_edu');
+            if (['freshman'].includes(userProfile.education)) tags.push('high_edu');
+
+            return tags;
+        }
+
+        // 根据标签筛选附加题
+        function selectAdditionalQuestions() {
+            const tags = getUserTags();
+            const selected = [];
+            const tagCount = {};
+
+            // 统计每个标签的题目数量需求
+            const tagWeights = {
+                'workplace': 3,
+                'student': 3,
+                'female': 2,
+                'male': 2,
+                'elderly': 3,
+                'high_edu': 2,
+                'freelance': 3,
+                'teenager': 4,
+                'middle_school': 2,
+                'high_school': 2,
+                'college': 2
+            };
+
+            // 计算用户需要的总题数（约8道）
+            let targetCount = 8;
+
+            // 计算每个标签的权重
+            tags.forEach(tag => {
+                tagCount[tag] = tagWeights[tag] || 2;
+            });
+
+            // 按标签筛选题目
+            let available = [...ADDITIONAL_QUESTIONS];
+            
+            // 如果是青少年，添加青少年专属题目
+            if (tags.includes('teenager')) {
+                available = [...available, ...TEENAGER_QUESTIONS];
+                targetCount = 10; // 青少年多两道题
+            }
+
+            // 首先收集直接匹配标签的题目
+            tags.forEach(tag => {
+                const matching = available.filter(q => q.tags.includes(tag) && !selected.find(s => s.id === q.id));
+                // 优先选择高权重标签的题目
+                matching.sort((a, b) => {
+                    const aWeight = a.tags.filter(t => t === tag).length;
+                    const bWeight = b.tags.filter(t => t === tag).length;
+                    return bWeight - aWeight;
+                });
+
+                const needed = tagCount[tag] || 2;
+                selected.push(...matching.slice(0, needed));
+            });
+
+            // 如果还不够，随机补充
+            while (selected.length < targetCount && available.length > selected.length) {
+                const remaining = available.filter(q => !selected.find(s => s.id === q.id));
+                if (remaining.length > 0) {
+                    const randomIndex = Math.floor(Math.random() * remaining.length);
+                    selected.push(remaining[randomIndex]);
+                }
+            }
+
+            return selected.slice(0, 10);
+        }
+
+        // 打乱数组顺序
+        function shuffleArray(array) {
+            const shuffled = [...array];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
+
+        // 计算SDS分数（含附加题折算和调试信息）
+        function calculateSDS() {
+            console.log('========== 开始计算SDS分数 ==========');
+            
+            // 第一步：计算SDS核心20题原始分
+            let coreRawScore = 0;
+            let coreFullScore = 0;
+            const coreQuestions = allQuestions.filter(q => q.id.startsWith('s'));
+            coreQuestions.forEach(q => {
+                const answer = answers[q.id];
+                if (answer !== undefined) {
+                    const score = q.reverse ? (5 - answer) : answer;
+                    coreRawScore += score;
+                    console.log(`核心题 ${q.id}: 选中值=${answer}, reverse=${q.reverse}, 得分=${score}`);
+                }
+                coreFullScore += 4;
+            });
+            console.log(`核心题原始分: ${coreRawScore} / ${coreFullScore}`);
+            
+            // 第二步：计算附加题原始分
+            let additionalRawScore = 0;
+            let additionalFullScore = 0;
+            let additionalCount = 0;
+            const additionalQuestions = allQuestions.filter(q => !q.id.startsWith('s'));
+            additionalQuestions.forEach(q => {
+                const answer = answers[q.id];
+                if (answer !== undefined) {
+                    const score = q.reverse ? (5 - answer) : answer;
+                    additionalRawScore += score;
+                    additionalCount++;
+                    console.log(`附加题 ${q.id}: 选中值=${answer}, reverse=${q.reverse}, 得分=${score}, optionType=${q.optionType}`);
+                }
+                additionalFullScore += 4;
+            });
+            console.log(`附加题原始分: ${additionalRawScore} / ${additionalFullScore} (共${additionalCount}题)`);
+            
+            // 第三步：将附加题按比例折算为80分等效分
+            let additionalEquivalent = 0;
+            if (additionalCount > 0) {
+                const additionalRatio = additionalRawScore / additionalFullScore;
+                additionalEquivalent = Math.round(additionalRatio * 80);  // 折算为80分满分
+                console.log(`附加题严重度比例: ${additionalRatio.toFixed(4)}, 折算后等效分: ${additionalEquivalent}/80`);
+            }
+            
+            // 第四步：综合得分 = 核心题原始分 × 0.6 + 附加题等效分 × 0.4
+            // 核心题权重60%，附加题权重40%（附加题影响更明显）
+            const combinedRawScore = Math.round(coreRawScore * 0.6 + additionalEquivalent * 0.4);
+            console.log(`综合原始分: ${coreRawScore}×0.6 + ${additionalEquivalent}×0.4 = ${combinedRawScore}`);
+            
+            // 第五步：标准分 = 综合原始分 / 80 × 100
+            // 或者 标准分 = 综合原始分 × 1.25（当综合原始分满分80时）
+            const standardScore = Math.round((combinedRawScore / 80) * 100);
+            console.log(`最终标准分: ${combinedRawScore}/80 × 100 = ${standardScore}`);
+            console.log('========== 计算完成 ==========');
+            
+            return standardScore;
+        }
+
+        // 获取抑郁等级
+        function getDepressionLevel(score) {
+            if (score < 53) return { level: 'normal', label: '正常范围', color: '#6BA3A0', desc: '你的情绪状态总体良好，继续保持' };
+            if (score < 63) return { level: 'mild', label: '轻度抑郁倾向', color: '#8BBFB8', desc: '你可能正经历一些情绪困扰' };
+            if (score < 73) return { level: 'moderate', label: '中度抑郁倾向', color: '#A8D4D0', desc: '建议关注并适当调整' };
+            return { level: 'severe', label: '重度抑郁倾向', color: '#C5E4E2', desc: '建议寻求专业帮助' };
+        }
+
+        // 计算维度分数
+        function calculateDimensionScores() {
+            dimensionScores = { emotion: 0, physical: 0, cognition: 0, behavior: 0 };
+            const dimensionCounts = { emotion: 0, physical: 0, cognition: 0, behavior: 0 };
+            const dimensionMax = { emotion: 0, physical: 0, cognition: 0, behavior: 0 };
+
+            allQuestions.forEach(q => {
+                const answer = answers[q.id];
+                if (answer !== undefined) {
+                    const score = q.reverse ? (5 - answer) : answer;
+                    dimensionScores[q.dimension] += score;
+                    dimensionCounts[q.dimension]++;
+                    dimensionMax[q.dimension] += 4;
+                }
+            });
+
+            // 转换为0-100分
+            Object.keys(dimensionScores).forEach(dim => {
+                if (dimensionCounts[dim] > 0) {
+                    dimensionScores[dim] = Math.round((dimensionScores[dim] / dimensionMax[dim]) * 100);
+                }
+            });
+            
+            console.log('维度分数:', dimensionScores);
+            console.log('维度题数:', dimensionCounts);
+        }
+
+        /* ============================================
+           页面渲染
+        ============================================ */
+        // 渲染答题页面
+        function renderQuestion() {
+            const question = allQuestions[currentIndex];
+            const progress = ((currentIndex + 1) / allQuestions.length) * 100;
+
+            document.getElementById('progress-bar').style.width = progress + '%';
+            document.getElementById('question-number').textContent = `题目 ${currentIndex + 1} / ${allQuestions.length}`;
+            document.getElementById('question-text').textContent = question.text;
+            document.getElementById('question-hint').textContent = question.hint || '';
+
+            const optionList = document.getElementById('option-list');
+            optionList.innerHTML = '';
+
+            // 根据optionType选择选项
+            let baseOptions = question.optionType === 'agreement' ? AGREEMENT_OPTIONS : FREQUENCY_OPTIONS;
+            let displayOptions = [...baseOptions];
+            
+            // 反向题的选项顺序反转
+            if (question.reverse) {
+                displayOptions = [...baseOptions].reverse();
+            }
+
+            displayOptions.forEach(opt => {
+                const div = document.createElement('div');
+                div.className = 'option-item';
+                // 存储原始value，不是显示顺序
+                div.dataset.value = opt.value;
+                div.innerHTML = `<span>${opt.text}</span><small>${opt.subtext}</small>`;
+                div.addEventListener('click', () => selectOption(question.id, opt.value));
+                optionList.appendChild(div);
+            });
+
+            // 显示已选答案
+            if (answers[question.id] !== undefined) {
+                const selected = optionList.querySelector(`[data-value="${answers[question.id]}"]`);
+                if (selected) selected.classList.add('selected');
+            }
+        }
+
+        // 选择选项
+        function selectOption(questionId, value) {
+            answers[questionId] = value;
+
+            // 高亮选中项
+            const options = document.querySelectorAll('.option-item');
+            options.forEach(opt => {
+                opt.classList.remove('selected');
+                if (parseInt(opt.dataset.value) === value) {
+                    opt.classList.add('selected');
+                }
+            });
+
+            // 禁用所有选项防止重复点击
+            options.forEach(opt => opt.style.pointerEvents = 'none');
+
+            // 最后一题直接显示结果（不再使用showLoading中间层）
+            if (currentIndex >= allQuestions.length - 1) {
+                setTimeout(() => {
+                    try {
+                        showResult();
+                    } catch(e) {
+                        console.error('显示结果出错:', e);
+                        alert('计算结果时出错，请重新测评');
+                    }
+                }, 300);
+            } else {
+                // 延迟切换到下一题
+                setTimeout(() => {
+                    currentIndex++;
+                    renderQuestion();
+                }, 400);
+            }
+        }
+
+        // 直接显示结果页（保留用于兼容性）
+        function showLoading() {
+            showResult();
+        }
+
+        // 显示结果页（带完整错误保护）
+        function showResult() {
+            // 计算分数
+            const score = calculateSDS();
+            const levelInfo = getDepressionLevel(score);
+            calculateDimensionScores();
+            
+            // 青少年结果页适配
+            const tags = getUserTags();
+            const isTeenager = tags.includes('teenager');
+            const isYoungTeen = tags.includes('young_teen');
+            
+            // 12-14岁特别提示
+            const youngTip = document.getElementById('young-teen-tip');
+            if (youngTip) {
+                youngTip.classList.toggle('hidden', !isYoungTeen);
+            }
+            
+            // 青少年热线
+            const teenHotline = document.getElementById('teen-hotline-section');
+            if (teenHotline) {
+                teenHotline.classList.toggle('hidden', !isTeenager);
+            }
+
+            // 渲染基础信息（带try-catch确保每个步骤都能完成）
+            try {
+                document.getElementById('result-score').textContent = score + ' 分';
+            } catch(e) { console.error('分数渲染出错:', e); }
+
+            try {
+                document.getElementById('result-grade').textContent = levelInfo.label;
+            } catch(e) { console.error('等级渲染出错:', e); }
+
+            try {
+                document.getElementById('result-subtitle').textContent = levelInfo.desc;
+            } catch(e) { console.error('描述渲染出错:', e); }
+
+            // 渲染评分范围
+            try {
+                renderScoreRange(score);
+            } catch(e) { console.error('评分范围渲染出错:', e); }
+
+            // 渲染雷达图
+            try {
+                renderRadarChart();
+            } catch(e) { console.error('雷达图渲染出错:', e); }
+
+            // 渲染详细分析
+            try {
+                document.getElementById('result-score-detail').textContent = generateScoreDetail(score);
+            } catch(e) { console.error('得分详情出错:', e); }
+
+            try {
+                document.getElementById('result-qualification').textContent = generateQualification(score, levelInfo);
+            } catch(e) { console.error('精准定性出错:', e); }
+
+            try {
+                document.getElementById('result-action-plan').textContent = generateActionPlan(score);
+            } catch(e) { console.error('应对方案出错:', e); }
+
+            try {
+                document.getElementById('warm-conclusion').textContent = generateWarmConclusion(score);
+            } catch(e) { console.error('结语出错:', e); }
+
+            // 渲染维度详情
+            try {
+                renderDimensionDetails();
+            } catch(e) { console.error('维度详情出错:', e); }
+
+            // 渲染详细建议
+            try {
+                renderDetailedSuggestions(score);
+            } catch(e) { console.error('详细建议出错:', e); }
+
+            // 无论前面是否出错，都必须显示结果页
+            try {
+                showPage('page-result');
+            } catch(e) {
+                console.error('页面切换出错:', e);
+                // 最后的兜底：如果showPage也失败，至少显示结果元素
+                const resultPage = document.getElementById('page-result');
+                if (resultPage) resultPage.style.display = 'block';
+            }
+        }
+
+        // 生成得分详情（含附加题贡献说明）
+        function generateScoreDetail(score) {
+            // 计算SDS核心20题原始分
+            let coreRawScore = 0;
+            let coreFullScore = 80;
+            const coreQuestions = allQuestions.filter(q => q.id.startsWith('s'));
+            coreQuestions.forEach(q => {
+                const answer = answers[q.id];
+                if (answer !== undefined) {
+                    coreRawScore += q.reverse ? (5 - answer) : answer;
+                }
+            });
+            
+            // 计算附加题原始分
+            let additionalRawScore = 0;
+            let additionalCount = 0;
+            let additionalFullScore = 0;
+            const additionalQuestions = allQuestions.filter(q => !q.id.startsWith('s'));
+            additionalQuestions.forEach(q => {
+                const answer = answers[q.id];
+                if (answer !== undefined) {
+                    additionalRawScore += q.reverse ? (5 - answer) : answer;
+                    additionalCount++;
+                }
+                additionalFullScore += 4;
+            });
+            
+            // 计算附加题等效分（折算为80分满分）
+            let additionalEquivalent = 0;
+            if (additionalCount > 0) {
+                const additionalRatio = additionalRawScore / additionalFullScore;
+                additionalEquivalent = Math.round(additionalRatio * 80);
+            }
+            
+            // 计算综合原始分
+            const combinedRawScore = Math.round(coreRawScore * 0.6 + additionalEquivalent * 0.4);
+            
+            const tags = getUserTags();
+            const isTeenager = tags.includes('teenager');
+
+            if (isTeenager) {
+                return `您的测评结果如下：
+
+📊 分数构成：
+• SDS核心20题原始分：${coreRawScore}分（满分${coreFullScore}分）
+• 差异化附加题原始分：${additionalRawScore}分（满分${additionalFullScore}分），等效折算后：${additionalEquivalent}分
+• 综合原始分：${coreRawScore}×0.6 + ${additionalEquivalent}×0.4 = ${combinedRawScore}分（满分80分）
+• 最终标准分：${score}分（满分100分）
+
+📋 计算方式：
+核心题权重60%，附加题权重40%。附加题分数会折算为与核心题相同的80分满分后再进行加权综合，最终换算为百分制标准分。
+
+这是根据您的年龄调整后的抑郁自评量表（SDS）的20道核心题目 + ${additionalCount}道青少年专属题目计算得出的结果。`;
+            }
+
+            return `您的测评结果如下：
+
+📊 分数构成：
+• SDS核心20题原始分：${coreRawScore}分（满分${coreFullScore}分）
+• 差异化附加题原始分：${additionalRawScore}分（满分${additionalFullScore}分），等效折算后：${additionalEquivalent}分
+• 综合原始分：${coreRawScore}×0.6 + ${additionalEquivalent}×0.4 = ${combinedRawScore}分（满分80分）
+• 最终标准分：${score}分（满分100分）
+
+📋 计算方式：
+核心题权重60%，附加题权重40%。附加题分数会折算为与核心题相同的80分满分后再进行加权综合，最终换算为百分制标准分。
+
+这是基于国际通用的抑郁自评量表（SDS）的20道核心题目，结合您的职业背景定制的${additionalCount}道附加题计算得出，经过标准化处理后的专业评分。`;
+        }
+
+        // 生成精准定性（200字以上）
+        function generateQualification(score, levelInfo) {
+            const tags = getUserTags();
+            const isTeenager = tags.includes('teenager');
+            const isYoungTeen = tags.includes('young_teen');
+            
+            const emotion = dimensionScores.emotion;
+            const physical = dimensionScores.physical;
+            const cognition = dimensionScores.cognition;
+            const behavior = dimensionScores.behavior;
+
+            // 青少年特殊定性
+            if (isTeenager) {
+                return generateTeenQualification(score, levelInfo, emotion, physical, cognition, behavior, isYoungTeen);
+            }
+
+            const qualifications = {
+                normal: `根据您的测评结果，您目前的抑郁情绪水平处于正常范围。这说明您在情绪调节方面表现良好，能够较好地应对日常生活中的压力和挑战。
+
+从维度得分来看，您的情绪维度得分为 ${emotion} 分，表明您的情绪状态相对稳定，能够以积极的心态面对生活中的起伏；躯体维度 ${physical} 分，说明您的生理状态良好，睡眠、食欲等基本功能维持在健康水平；认知维度 ${cognition} 分，显示您对自我和未来的认知较为客观积极；行为维度 ${behavior} 分，反映出您在日常生活和社交活动中保持着正常的活力和参与度。
+
+这种状态值得珍惜和保持。建议您继续保持当前的健康习惯，适当关注心理健康，定期进行自我调节和放松，以维持这种良好的心理状态。同时，也可以通过培养兴趣爱好、加强社交互动等方式，进一步提升心理韧性。`,
+
+                mild: `根据您的测评结果，您目前存在轻度抑郁情绪倾向。您可能在近期经历了一些情绪波动，偶尔感到心情低落、兴趣减退，但这些感受尚处于可控范围内，通过适当的自我调节可以得到改善。
+
+从维度分析来看，您的情绪维度得分为 ${emotion} 分，可能表明您在某些时候会感到情绪低落或易怒，但整体上还能维持基本的情绪平衡；躯体维度 ${physical} 分，或许在睡眠、食欲等生理方面出现了一些轻微的变化，但未严重影响日常生活；认知维度 ${cognition} 分，显示您可能对一些事情产生了消极的想法，但还能保持相对客观的判断；行为维度 ${behavior} 分，反映出您在社交或日常活动中可能感到有些疲惫或动力不足，但基本功能尚存。
+
+轻度抑郁倾向在现代社会中较为常见，往往与工作压力、生活变化、人际关系等因素有关。这种情况通常不需要药物治疗，通过生活方式的调整、心理疏导、适度运动等非药物干预手段，大多数人都能够有效改善。重要的是，您已经察觉到了这些变化，并主动寻求了解，这是迈向积极改变的第一步。`,
+
+                moderate: `根据您的测评结果，您目前存在中度抑郁情绪倾向。这表明您可能在过去一段时间内持续受到情绪低落的困扰，日常功能受到了一定影响。您可能经常感到疲惫、无助，对原本喜欢的事物失去兴趣，睡眠和食欲也可能出现明显变化。
+
+从维度得分来看，您的情绪维度得分为 ${emotion} 分，说明情绪困扰已经较为明显，可能经常感到沮丧、焦虑或空虚；躯体维度 ${physical} 分，表明生理状态受到了较大影响，可能出现失眠、早醒、食欲改变、身体乏力等症状；认知维度 ${cognition} 分，反映出您的思维模式可能变得更加消极，对未来感到悲观，自我评价下降；行为维度 ${behavior} 分，显示您在社交活动、工作效率等方面出现了明显的退缩或动力不足。
+
+中度抑郁倾向需要引起足够重视。这种状态如果持续存在，可能会对您的工作、学习、人际关系等产生持续性的负面影响。此时，单纯依靠自我调节可能难以取得理想效果，建议您寻求专业心理咨询师的帮助，通过认知行为疗法等专业方法，系统性地改善心理状态。同时，配合适当的生活调整，也能够加速康复进程。`,
+
+                severe: `根据您的测评结果，您目前存在较明显的重度抑郁情绪倾向。您可能已经长期处于情绪低谷中，日常生活的多个方面都受到了显著影响。您可能感到极度的疲惫、绝望，对未来完全失去希望，甚至可能产生自伤或轻生的想法。
+
+从维度分析来看，您的情绪维度高达 ${emotion} 分，表明您正处于深度的情绪困扰中，几乎无法感受到积极的情绪体验；躯体维度 ${physical} 分，说明您的生理功能受到了严重影响，严重的睡眠障碍、食欲改变、身体疼痛等症状可能长期存在；认知维度 ${cognition} 分，显示出您的思维可能被消极想法完全占据，自我评价极低，甚至出现自我否定的认知扭曲；行为维度 ${behavior} 分，反映出您可能已经无法维持正常的日常生活和工作，社交活动大幅减少，甚至出现自我封闭的行为。
+
+重度抑郁倾向是一种需要专业医疗干预的状态。这并不意味着您"软弱"或"失败"，而是一种需要治疗的医学状况。我们强烈建议您尽快前往正规医院的心理科或精神科就诊，由专业医生进行全面评估和诊断。必要时，医生会根据您的情况推荐药物治疗或心理治疗。请记住，抑郁是可以治疗的，通过专业的帮助，您完全可以走出低谷，重获健康和希望。`
+            };
+
+            return qualifications[levelInfo.level];
+        }
+
+        // 生成详细成因分析（300字以上）
+        function generateDetailedCauses(score) {
+            const tags = getUserTags();
+            const causes = [];
+            const dimensionScores = window.dimensionScores;
+
+            // 维度分析
+            if (dimensionScores.emotion > 60) {
+                causes.push('情绪维度得分偏高，说明您近期可能频繁经历情绪波动，容易感到沮丧、焦虑或空虚。这可能与压力累积、情绪调节能力下降或长期的情绪压抑有关。');
+            }
+            if (dimensionScores.physical > 60) {
+                causes.push('躯体维度得分偏高，表明您的生理状态受到了情绪问题的影响。睡眠障碍、食欲改变、身体疲惫等躯体症状，往往是情绪问题的外在表现，需要同步关注。');
+            }
+            if (dimensionScores.cognition > 60) {
+                causes.push('认知维度得分偏高，说明您的思维模式可能存在一些消极倾向，容易产生悲观、自我否定或过度担忧的想法。这些认知模式会进一步强化负面情绪，形成恶性循环。');
+            }
+            if (dimensionScores.behavior > 60) {
+                causes.push('行为维度得分偏高，反映出您在行为层面出现了退缩或动力不足，可能减少了社交活动，工作效率下降，日常生活受到明显影响。');
+            }
+
+            // 人群特定分析
+            if (tags.includes('workplace')) {
+                causes.push('\n\n从职业角度看，工作压力可能是重要的诱因。长期的工作压力、职业发展焦虑、复杂的人际关系、工作与生活的失衡，都可能导致情绪问题的累积。职场中普遍存在的竞争文化、绩效压力、不确定性，都会持续消耗心理能量。如果您经常感到工作带来的压力难以承受，这是很常见的职业心理问题。');
+            }
+            if (tags.includes('student')) {
+                causes.push('\n\n从学生角度看，学业压力是重要因素之一。激烈的学业竞争、对成绩和排名的过度关注、与同学的比较心理，都会导致持续的焦虑感。同时，对未来的不确定性、自我期望与现实的落差、社交压力等，都可能成为情绪困扰的源头。在当前的教育环境下，很多学生都面临类似的压力，你并不孤单。');
+            }
+            if (tags.includes('female')) {
+                causes.push('\n\n从性别角度看，女性往往更容易受到情绪问题的影响。这可能与生理周期、激素变化、社会角色的多重期待有关。女性常常需要在工作、家庭、社会期望之间寻求平衡，这种多重角色的压力会持续消耗心理能量。此外，女性往往更敏感、更善于情感表达，这在带来细腻情感体验的同时，也可能让负面情绪更加明显。');
+            }
+            if (tags.includes('male')) {
+                causes.push('\n\n从性别角度看，男性在情绪问题上往往面临特殊的挑战。社会文化常常期待男性"坚强"、"不轻易表达脆弱"，这可能导致您长期压抑自己的情绪，无法获得有效的情感支持。工作压力、经济责任、社会角色期待，都可能成为沉重的负担。很多男性习惯于用工作或沉默来应对情绪问题，但这并不是有效的解决方案。');
+            }
+            if (tags.includes('elderly')) {
+                causes.push('\n\n从年龄角度看，中老年阶段面临着独特的生活挑战。退休后的角色转变、社交圈的缩减、健康焦虑、代际沟通障碍等，都可能引发情绪问题。这个阶段的人们往往经历了更多的失去（健康、亲友、工作角色），需要面对人生意义的重新思考。如果缺乏有效的应对策略和心理支持，就容易出现情绪困扰。');
+            }
+            if (tags.includes('high_edu')) {
+                causes.push('\n\n从教育背景看，高学历人群往往面临特殊的心理压力。完美主义倾向、对自我的高期待、内卷文化的环境、理想与现实的落差，都可能导致持续的焦虑和挫败感。知识分子的思维特点有时会让人过度理性化，用"应该"和"必须"来要求自己，这反而加重了心理负担。');
+            }
+            if (tags.includes('freelance')) {
+                causes.push('\n\n从职业形态看，自由职业者面临着独特的压力源。收入的不确定性、工作与生活的边界模糊、缺乏固定的社交环境、自我管理的挑战，都可能导致持续的心理压力。没有固定的同事和团队支持，容易产生孤独感和孤立感。同时，对未来的不确定性和对自我价值的怀疑，也可能是重要的诱因。');
+            }
+
+            // 通用成因
+            causes.push('\n\n除了上述特定因素外，以下普遍因素也可能对您的情绪产生影响：长期的生活方式不规律、缺乏运动、营养不良、睡眠不足等生理因素；人际关系紧张、缺乏社会支持、孤独感等社会因素；负面的生活事件（如失恋、失业、亲人离世）、长期的慢性压力等环境因素；以及遗传倾向、性格特点（如敏感、完美主义、过度自我要求）等个体因素。');
+
+            // 青少年特定成因
+            if (tags.includes('teenager')) {
+                causes.push('\n\n从青少年角度看，你正处在一个特殊的成长阶段。这个时期的身体变化、激素波动、自我认同探索，都可能带来情绪上的起伏。学业压力（考试、升学、成绩排名）、同伴关系（被接纳、被认可、有没有好朋友）、家庭关系（父母的期望、家庭氛围、被理解的程度），是青少年抑郁情绪最常见的三大源头。');
+            }
+            if (tags.includes('middle_school')) {
+                causes.push('\n\n作为初中生，你可能正在适应新的学习环境和更激烈的竞争。小升初的过渡、青春期的开始、自我意识的觉醒，都带来了新的挑战。同时，叛逆期与父母的沟通可能变得困难，这让你感到不被理解。这种种变化叠加在一起，确实会让人感到压力大。');
+            }
+            if (tags.includes('young_teen')) {
+                causes.push('\n\n作为12-14岁的青少年，你的身体和大脑正在快速发育。激素的变化会影响情绪，让你有时候感到烦躁、低落或者莫名其妙的不安。这是正常的生理现象，但确实会让人感到困惑。遇到困难时，记得找身边信任的大人聊聊——爸爸妈妈、老师、或者学校的心理老师，都是你可以求助的人。');
+            }
+
+            return causes.join('');
+        }
+
+        // 渲染维度详情
+        function renderDimensionDetails() {
+            const container = document.getElementById('dimension-scores-detail');
+            const dimensions = [
+                { key: 'emotion', name: '情绪维度', desc: '反映您的情绪状态，包括抑郁、焦虑、孤独感等' },
+                { key: 'physical', name: '躯体维度', desc: '反映您的生理状态，包括睡眠、食欲、精力等' },
+                { key: 'cognition', name: '认知维度', desc: '反映您的思维模式，包括自我评价、对未来的看法等' },
+                { key: 'behavior', name: '行为维度', desc: '反映您的外在行为，包括社交、工作、日常活动等' }
+            ];
+
+            let html = '';
+            dimensions.forEach(dim => {
+                const score = dimensionScores[dim.key];
+                let interpretation = '';
+
+                if (score < 40) {
+                    interpretation = '表现良好，无需过度担心';
+                } else if (score < 60) {
+                    interpretation = '有轻微问题，建议适当关注';
+                } else if (score < 75) {
+                    interpretation = '存在明显问题，需要采取改善措施';
+                } else {
+                    interpretation = '问题较为严重，建议寻求专业帮助';
+                }
+
+                html += `
+                    <div class="dimension-score">
+                        <div class="dimension-name">${dim.name}</div>
+                        <div class="dimension-value">${score} / 100</div>
+                    </div>
+                    <p style="margin-bottom: 16px; color: var(--text-light); line-height: 1.7;">
+                        <strong>解读：</strong>${interpretation}。${dim.desc}您的得分为 ${score} 分，${getDimensionInterpretation(dim.key, score)}
+                    </p>
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        // 获取维度解读
+        function getDimensionInterpretation(dimension, score) {
+            const interpretations = {
+                emotion: {
+                    low: '情绪状态相对稳定，能够以积极的心态面对生活。',
+                    medium: '情绪波动较为明显，可能经常感到沮丧或焦虑。',
+                    high: '情绪困扰严重，可能长期处于抑郁或焦虑状态。'
+                },
+                physical: {
+                    low: '生理状态良好，睡眠、食欲等功能正常。',
+                    medium: '生理功能受到一定影响，可能存在睡眠或食欲问题。',
+                    high: '生理症状明显，可能有严重的睡眠障碍或身体不适。'
+                },
+                cognition: {
+                    low: '思维模式较为积极，自我认知客观合理。',
+                    medium: '思维出现消极倾向，可能对未来感到担忧。',
+                    high: '认知扭曲明显，可能充满消极想法和自我否定。'
+                },
+                behavior: {
+                    low: '行为活跃，能够正常参与社交和日常活动。',
+                    medium: '行为动力下降，可能减少社交或工作效率降低。',
+                    high: '行为严重退缩，可能无法维持正常的生活和工作。'
+                }
+            };
+
+            let level = 'low';
+            if (score >= 40 && score < 60) level = 'medium';
+            else if (score >= 60) level = 'high';
+
+            return interpretations[dimension][level];
+        }
+
+        // 渲染详细建议
+        function renderDetailedSuggestions(score) {
+            const container = document.getElementById('detailed-suggestions');
+            const levelInfo = getDepressionLevel(score);
+
+            let html = '';
+
+            // 根据等级生成不同建议
+            if (levelInfo.level === 'normal') {
+                html += generateNormalSuggestions();
+            } else if (levelInfo.level === 'mild') {
+                html += generateMildSuggestions();
+            } else if (levelInfo.level === 'moderate') {
+                html += generateModerateSuggestions();
+            } else {
+                html += generateSevereSuggestions();
+            }
+
+            container.innerHTML = html;
+        }
+
+        // 正常等级建议
+        function generateNormalSuggestions() {
+            return `
+                <div class="detailed-suggestion">
+                    <h4>🌅 作息调整建议</h4>
+                    <p>保持良好的作息习惯对维持心理健康至关重要。建议您：</p>
+                    <ul>
+                        <li>每天固定时间入睡和起床，例如晚上11点前入睡，早上7点左右起床</li>
+                        <li>确保每天获得7-8小时的优质睡眠</li>
+                        <li>睡前1小时避免使用电子设备，可以阅读纸质书籍或听轻音乐</li>
+                        <li>如果条件允许，中午可以安排20-30分钟的午休，但不宜过长</li>
+                        <li>保持卧室环境安静、黑暗、凉爽，创造良好的睡眠环境</li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🍎 饮食调理建议</h4>
+                    <p>均衡的营养摄入对情绪稳定有重要作用。建议您：</p>
+                    <ul>
+                        <li>增加富含色氨酸的食物，如香蕉、牛奶、坚果、鸡蛋，有助于合成血清素</li>
+                        <li>适量摄入富含Omega-3脂肪酸的食物，如深海鱼类（三文鱼、金枪鱼）、亚麻籽</li>
+                        <li>补充B族维生素，多吃全谷物、绿叶蔬菜、豆类</li>
+                        <li>保持规律的进餐时间，避免暴饮暴食或长时间不吃</li>
+                        <li>适度摄入富含维生素D的食物，如蛋黄、强化牛奶，适当晒太阳</li>
+                        <li>限制高糖食物、过度咖啡因（咖啡、浓茶）和酒精的摄入</li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🏃 运动方案</h4>
+                    <p>规律运动是维护心理健康最有效的方法之一。建议您：</p>
+                    <ul>
+                        <li>每周进行3-4次有氧运动，每次30-40分钟，如快走、慢跑、游泳、骑自行车</li>
+                        <li>选择自己喜欢的运动方式，这样更容易坚持</li>
+                        <li>结合力量训练，每周2次，增强体质和自信心</li>
+                        <li>尝试瑜伽或太极等身心练习，有助于放松和压力管理</li>
+                        <li>利用午休时间进行10-15分钟的散步，缓解工作压力</li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🧘 情绪疏导方法</h4>
+                    <p>掌握简单的情绪管理技巧，帮助您保持心理平衡：</p>
+                    <ul>
+                        <li>练习4-7-8呼吸法：吸气4秒，屏息7秒，呼气8秒，重复4次</li>
+                        <li>学习5感着陆技术：当感到焦虑时，说出5个能看到的、4个能触碰的、3个能听到的、2个能闻到的、1个能尝到的</li>
+                        <li>尝试情绪日记：每天记录3件让你感到感恩的小事</li>
+                        <li>练习正念冥想：每天10分钟，专注于当下的感受</li>
+                        <li>学习认知重构：当出现消极想法时，尝试寻找更客观的替代解释</li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🤝 社交与支持建议</h4>
+                    <p>良好的社会支持是心理健康的重要保障：</p>
+                    <ul>
+                        <li>定期与家人、朋友保持联系，哪怕只是简单的问候</li>
+                        <li>培养1-2个可以深度交流的朋友，建立信任关系</li>
+                        <li>参与兴趣小组或社群活动，扩展社交圈</li>
+                        <li>学会向他人表达需求和情感，不要总是独自承担</li>
+                        <li>在他人需要帮助时伸出援手，这种互助关系会增强彼此的联系</li>
+                    </ul>
+                </div>
+
+            `;
+        }
+
+        // 轻度等级建议
+        function generateMildSuggestions() {
+            let html = `
+                <div class="detailed-suggestion">
+                    <h4>🌅 作息调整建议</h4>
+                    <p>规律作息对改善轻度抑郁情绪非常重要。建议您：</p>
+                    <ul>
+                        <li>建立固定的睡眠时间表，每天在相同时间入睡和起床（建议晚上10:30-11:00入睡，早上6:30-7:30起床）</li>
+                        <li>确保每晚获得7-8小时的睡眠，睡眠不足会加重情绪问题</li>
+                        <li>睡前1-2小时停止使用电子设备，蓝光会影响褪黑素分泌</li>
+                        <li>建立睡前放松仪式，如温水泡脚、听轻音乐、阅读纸质书籍</li>
+                        <li>白天适当暴露在自然光下，帮助调节生物钟</li>
+                        <li>如果午休，控制在20-30分钟，避免影响晚间睡眠</li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🍎 饮食调理建议</h4>
+                    <p>通过饮食调整来改善情绪是可行且有效的方法：</p>
+                    <ul>
+                        <li><strong>增加情绪友好食物：</strong>富含色氨酸的食物（香蕉、牛奶、火鸡肉、坚果）帮助合成血清素；富含Omega-3的食物（深海鱼类、亚麻籽、核桃）改善大脑功能；富含镁的食物（深绿色蔬菜、全谷物、豆类）缓解焦虑</li>
+                        <li><strong>稳定血糖：</strong>选择低升糖指数食物，避免血糖剧烈波动导致的情绪起伏</li>
+                        <li><strong>一日三餐建议：</strong>
+                            <br>• 早餐：全麦面包+鸡蛋+牛奶+水果
+                            <br>• 午餐：糙米饭+瘦肉+大量蔬菜
+                            <br>• 晚餐：鱼肉+蔬菜+少量主食
+                            <br>• 加餐：坚果、酸奶、水果
+                        </li>
+                        <li><strong>限制物质：</strong>减少咖啡因（咖啡、浓茶、能量饮料），避免酒精，限制高糖食品</li>
+                        <li><strong>保持水分：</strong>每天饮用足够的水（约8杯），脱水会影响情绪和认知功能</li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🏃 运动方案</h4>
+                    <p>运动是改善轻度抑郁最有效的非药物干预之一。建议您：</p>
+                    <ul>
+                        <li><strong>运动频率：</strong>每周至少3-4次，每次30-45分钟</li>
+                        <li><strong>推荐运动类型：</strong>
+                            <br>• 有氧运动：快走、慢跑、游泳、骑自行车、跳绳
+                            <br>• 力量训练：每周2次，简单的自重训练（深蹲、俯卧撑、平板支撑）
+                            <br>• 身心练习：瑜伽、太极、气功，有助于放松身心
+                        </li>
+                        <li><strong>循序渐进：</strong>如果之前缺乏运动，从每天15-20分钟快走开始，逐渐增加强度和时长</li>
+                        <li><strong>户外运动：</strong>优先选择户外运动，自然环境本身就有疗愈作用</li>
+                        <li><strong>运动时机：</strong>下午或傍晚运动比早晨运动更有助于改善睡眠</li>
+                        <li><strong>注意事项：</strong>运动后不要立即洗冷水澡，避免在睡前2小时内进行剧烈运动</li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🧘 情绪疏导方法</h4>
+                    <p>学习并实践情绪管理技巧，帮助您更好地应对情绪困扰：</p>
+                    <ul>
+                        <li><strong>4-7-8呼吸法：</strong>用鼻子吸气4秒，屏息7秒，用嘴巴缓慢呼气8秒。重复4-8次。这个方法可以快速激活副交感神经，缓解焦虑。</li>
+                        <li><strong>5感着陆技术：</strong>当感到情绪失控时，说出5个你能看到的物体、4个你能触碰的东西、3种你能听到的声音、2种你能闻到的气味、1种你能尝到的味道。这有助于将注意力从负面想法转移到当下。</li>
+                        <li><strong>情绪日记：</strong>每天记录：①今天的情绪评分（1-10分）②触发情绪的事件③身体感受④自己的想法⑤如何应对。持续记录2周，可以帮助您识别情绪模式和触发因素。</li>
+                        <li><strong>认知重构练习：</strong>
+                            <br>① 识别消极想法（如"我做什么都做不好"）
+                            <br>② 质疑这个想法（证据是什么？有没有反例？）
+                            <br>③ 生成更平衡的想法（如"这件事我确实没做好，但其他事情我做得不错"）
+                        </li>
+                        <li><strong>正念冥想：</strong>每天10-15分钟，专注于呼吸，当思绪飘走时，温和地将其拉回。可以使用冥想App（如Headspace、Calm）辅助练习。</li>
+                        <li><strong>渐进式肌肉放松：</strong>从脚趾开始，依次紧张和放松身体的每个部位，帮助释放身体紧张。</li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🤝 社交与支持建议</h4>
+                    <p>建立和维护良好的社会支持系统对改善轻度抑郁至关重要：</p>
+                    <ul>
+                        <li><strong>主动联系：</strong>不要等待别人来联系你，主动给朋友或家人发个消息、打个电话</li>
+                        <li><strong>表达需求：</strong>学会直接表达你的感受和需要，例如"我现在心情不太好，能陪我聊聊吗？"</li>
+                        <li><strong>选择性社交：</strong>优先与那些支持你、理解你的人交往，暂时远离那些让你感到消耗的关系</li>
+                        <li><strong>参与活动：</strong>即使没有动力，也要试着参加一些低压力的社交活动，如一起吃饭、散步、看电影</li>
+                        <li><strong>加入支持小组：</strong>寻找有相似经历的人，分享彼此的感受和应对策略</li>
+                        <li><strong>寻求专业帮助：</strong>如果自我调节2周后效果不明显，建议预约心理咨询师进行专业评估和指导</li>
+                        <li><strong>推荐资源：</strong>
+                            <br>• 书籍：《伯恩斯新情绪疗法》、《当下的力量》
+                            <br>• APP：潮汐、Keep心理、壹心理
+                            <br>• 线上咨询：简单心理、壹心理、京东健康
+                        </li>
+                    </ul>
+                </div>
+
+            `;
+            return html;
+        }
+
+        // 中度等级建议
+        function generateModerateSuggestions() {
+            let html = `
+                <div class="detailed-suggestion">
+                    <h4>🌅 作息调整建议</h4>
+                    <p>对于中度抑郁倾向，规律的作息是改善的基础。建议您：</p>
+                    <ul>
+                        <li><strong>严格的时间表：</strong>建立并严格遵守固定的睡眠-觉醒周期，建议每晚10:00-10:30上床，早上6:30-7:00起床，包括周末也要保持一致</li>
+                        <li><strong>睡眠环境优化：</strong>
+                            <br>• 保持卧室黑暗（使用遮光窗帘）、安静（使用耳塞或白噪音机）、凉爽（18-20°C）
+                            <br>• 床只用于睡眠和性活动，不要在床上工作、看电视或使用手机
+                            <br>• 如果20分钟内无法入睡，离开卧室做些放松活动，直到困意再返回
+                        </li>
+                        <li><strong>睡前仪式：</strong>建立1-2小时的睡前放松程序，包括温水澡、阅读、冥想、拉伸等</li>
+                        <li><strong>光照管理：</strong>早晨醒来后立即暴露在明亮光线下，帮助调节生物钟；睡前避免强光</li>
+                        <li><strong>限制午睡：</strong>如果必须午休，限制在15-20分钟，且不要在下午3点后午睡</li>
+                        <li><strong>避免刺激物：</strong>下午2点后避免咖啡因，晚餐避免酒精和辛辣食物</li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🍎 饮食调理建议</h4>
+                    <p>营养干预可以辅助改善中度抑郁症状。建议您：</p>
+                    <ul>
+                        <li><strong>增加关键营养素：</strong>
+                            <br>• 色氨酸：每天摄入含色氨酸食物（牛奶、香蕉、火鸡肉、鸡蛋、燕麦）
+                            <br>• Omega-3：每周吃2-3次深海鱼，或每日补充鱼油（1000-2000mg EPA+DHA）
+                            <br>• B族维生素：每日补充B族复合维生素，多吃全谷物、绿叶蔬菜、豆类
+                            <br>• 维生素D：每日补充1000-2000IU，或每周晒太阳15-20分钟
+                            <br>• 镁：每日补充400mg，或多吃深绿色蔬菜、坚果、全谷物
+                        </li>
+                        <li><strong>稳定血糖饮食：</strong>
+                            <br>• 选择低升糖指数碳水化合物（糙米、燕麦、全麦面包）
+                            <br>• 每餐包含蛋白质（瘦肉、鱼类、豆类、蛋类）
+                            <br>• 增加膳食纤维摄入（蔬菜、水果、全谷物）
+                            <br>• 避免精制糖和加工食品
+                        </li>
+                        <li><strong>具体饮食计划：</strong>
+                            <br>• 早餐（7:30）：燕麦粥+鸡蛋+牛奶+香蕉
+                            <br>• 上午加餐（10:30）：坚果+酸奶
+                            <br>• 午餐（12:30）：糙米饭+瘦肉+大量深绿色蔬菜
+                            <br>• 下午加餐（15:30）：水果+少量坚果
+                            <br>• 晚餐（18:30）：鱼肉+蔬菜+少量全谷物
+                            <br>• 睡前（21:00）：温牛奶（可选）
+                        </li>
+                        <li><strong>避免的物质：</strong>
+                            <br>• 完全戒除酒精，酒精是中枢神经抑制剂，会加重抑郁症状
+                            <br>• 限制咖啡因（咖啡、茶、可乐），建议每日不超过200mg
+                            <br>• 避免高糖食物，血糖波动会加重情绪起伏
+                            <br>• 减少加工食品和反式脂肪酸
+                        </li>
+                        <li><strong>保持水分：</strong>每日饮水2-2.5升，脱水会影响情绪和认知功能</li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🏃 运动方案</h4>
+                    <p>运动是治疗中度抑郁的有效辅助手段。建议您：</p>
+                    <ul>
+                        <li><strong>运动处方：</strong>
+                            <br>• 频率：每周4-5次
+                            <br>• 时长：每次30-45分钟
+                            <br>• 强度：中等强度（心率最大值的60-70%，感觉有些喘但还能说话）
+                        </li>
+                        <li><strong>推荐运动组合：</strong>
+                            <br>• 有氧运动（每周3-4次）：快走、慢跑、游泳、骑自行车、有氧操
+                            <br>• 力量训练（每周2次）：全身性的简单训练，促进内啡肽分泌
+                            <br>• 瑜伽/太极（每周2次）：结合呼吸和伸展，有助于放松和压力管理
+                        </li>
+                        <li><strong>渐进式计划：</strong>
+                            <br>• 第1-2周：每天快走15-20分钟
+                            <br>• 第3-4周：每天快走25-30分钟
+                            <br>• 第5-6周：每天30分钟有氧运动 + 10分钟力量训练
+                            <br>• 第7周后：保持每周4-5次，每次30-45分钟
+                        </li>
+                        <li><strong>运动时机：</strong>
+                            <br>• 早晨运动：有助于提升一天的情绪和精力
+                            <br>• 下午/傍晚运动：有助于缓解一天的压力，改善晚间睡眠
+                            <br>• 避免在睡前2小时内进行剧烈运动
+                        </li>
+                        <li><strong>环境选择：</strong>优先选择户外运动，自然环境（公园、树林、水边）有额外的疗愈效果</li>
+                        <li><strong>社交运动：</strong>尝试与他人一起运动，如参加健身班、与朋友慢跑，社交+运动双倍效果</li>
+                        <li><strong>注意事项：</strong>
+                            <br>• 如果身体极度疲劳，可以从温和的散步开始
+                            <br>• 运动后做好拉伸，避免肌肉酸痛
+                            <br>• 记录运动日记，增强成就感和持续性
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🧘 情绪疏导方法</h4>
+                    <p>掌握系统的情绪管理技术对中度抑郁的改善至关重要。建议您：</p>
+                    <ul>
+                        <li><strong>呼吸调节技术：</strong>
+                            <br>• 4-7-8呼吸法：每日练习3-5次，每次4-8个循环，快速激活放松反应
+                            <br>• 箱式呼吸法：吸气4秒-屏息4秒-呼气4秒-屏息4秒，适合快速缓解焦虑
+                            <br>• 腹式呼吸：手放在腹部，感受腹部的起伏，每次练习5-10分钟
+                        </li>
+                        <li><strong>正念冥想练习：</strong>
+                            <br>• 每日15-20分钟正念呼吸冥想
+                            <br>• 每日10分钟身体扫描冥想
+                            <br>• 使用冥想App（Headspace、Calm、潮汐）引导练习
+                            <br>• 参加正念课程或工作坊，学习系统的方法
+                        </li>
+                        <li><strong>认知行为技巧：</strong>
+                            <br>• 每日记录"三栏笔记"：触发事件 → 自动想法 → 情绪/行为
+                            <br>• 识别并挑战消极自动想法（如"我是个失败者"）
+                            <br>• 生成更平衡的替代想法（如"我在这件事上失败了，但我在其他方面有成就"）
+                            <br>• 行为激活：制定小而具体的活动计划，逐步增加愉快活动
+                        </li>
+                        <li><strong>情绪表达技术：</strong>
+                            <br>• 写作疗法：每天15分钟自由书写，不加评判地表达所有想法和感受
+                            <br>• 情绪命名：准确识别和命名自己的情绪（如"我感到失望"而非"我不好"）
+                            <br>• 艺术表达：通过绘画、音乐、舞蹈等艺术形式表达情绪
+                        </li>
+                        <li><strong>渐进式肌肉放松：</strong>
+                            <br>• 每日练习1次，每次15-20分钟
+                            <br>• 从脚趾开始，依次紧张（5秒）-放松（10秒）每个肌肉群
+                            <br>• 有助于缓解身体紧张，改善睡眠
+                        </li>
+                        <li><strong>专业心理治疗：</strong>
+                            <br>• 建议寻求专业心理咨询师的帮助
+                            <br>• 认知行为疗法（CBT）对中度抑郁有明确疗效
+                            <br>• 通常需要8-16次咨询，每周1次
+                            <br>• 可通过简单心理、壹心理等平台预约专业咨询师
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🤝 社交与支持建议</h4>
+                    <p>对于中度抑郁，建立支持系统是康复的重要组成部分。建议您：</p>
+                    <ul>
+                        <li><strong>主动寻求支持：</strong>
+                            <br>• 向信任的家人或朋友坦诚你的状况
+                            <br>• 明确表达你的需要（如"我需要有人陪我"而不是"我没事"）
+                            <br>• 不要等到"准备好"了才去联系他人，行动在动力之前
+                        </li>
+                        <li><strong>选择性社交：</strong>
+                            <br>• 优先与那些支持你、理解你的人交往
+                            <br>• 暂时远离那些批评、否定或让你感到消耗的关系
+                            <br>• 设定健康的边界，学会说"不"
+                        </li>
+                        <li><strong>低压力社交活动：</strong>
+                            <br>• 与信任的人一起吃饭、散步、看电影
+                            <br>• 参加兴趣小组（读书会、运动群、手工课）
+                            <br>• 志愿服务：帮助他人可以提升自我价值感
+                        </li>
+                        <li><strong>专业支持：</strong>
+                            <br>• 预约心理咨询师，进行系统性的心理治疗
+                            <br>• 推荐认知行为疗法（CBT）或人际心理治疗（IPT）
+                            <br>• 每周1次，持续8-16周
+                            <br>• 可选择线上或线下咨询
+                        </li>
+                        <li><strong>支持小组：</strong>
+                            <br>• 参加抑郁患者支持小组，与有相似经历的人交流
+                            <br>• 分享感受和应对策略，减少孤独感
+                            <br>• 许多医院和社区组织都提供免费的支持小组
+                        </li>
+                        <li><strong>家庭支持：</strong>
+                            <br>• 教育家人了解抑郁，消除误解和偏见
+                            <br>• 请家人协助监督作息、饮食和运动计划的执行
+                            <br>• 在家人的陪伴下进行愉悦活动
+                        </li>
+                    </ul>
+                </div>
+
+            `;
+            return html;
+        }
+
+        // 重度等级建议
+        function generateSevereSuggestions() {
+            let html = `
+                <div class="detailed-suggestion">
+                    <h4>🏥 紧急就医建议</h4>
+                    <p><strong>您的测评结果显示重度抑郁倾向，这是一个需要立即关注的情况。</strong></p>
+                    <ul>
+                        <li><strong>立即行动：</strong>建议您尽快（最好在1周内）前往正规医院的精神科或心理科就诊</li>
+                        <li><strong>医院选择：</strong>优先选择三甲医院的精神科/心理科，或当地专业的精神卫生中心</li>
+                        <li><strong>就诊准备：</strong>
+                            <br>• 带上身份证和医保卡
+                            <br>• 记录您的主要症状和持续时间
+                            <br>• 列出您正在服用的所有药物（包括非处方药）
+                            <br>• 如果可能，请一位信任的家人或朋友陪同
+                        </li>
+                        <li><strong>可能需要的检查：</strong>
+                            <br>• 心理测评和访谈评估
+                            <br>• 身体检查（排除其他身体疾病）
+                            <br>• 血液检查（甲状腺功能、维生素水平等）
+                        </li>
+                        <li><strong>危机干预：</strong>如果您有自伤或轻生的想法，请立即：
+                            <br>• 前往最近的医院急诊科
+                            <br>• 拨打心理危机干预热线：010-82951332、400-161-9995
+                            <br>• 联系您信任的人，不要独自面对
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>💊 专业治疗方案</h4>
+                    <p><strong>重要声明：</strong>以下内容仅供科普参考，不构成医疗建议。治疗方案必须由专业医生制定和监督。</p>
+                    <p>重度抑郁通常需要综合治疗，包括药物治疗、心理治疗，必要时可能需要物理治疗：</p>
+                    <ul>
+                        <li><strong>药物治疗：</strong>
+                            <br>• <strong>必要性：</strong>对于重度抑郁，药物治疗通常是必需的，可以快速缓解严重症状
+                            <br>• <strong>常用药物：</strong>
+                                &nbsp;&nbsp;• SSRI：氟西汀、舍曲林、艾司西酞普兰等（一线选择）
+                                &nbsp;&nbsp;• SNRI：文拉法辛、度洛西汀（对伴有疼痛或焦虑的患者）
+                                &nbsp;&nbsp;• 其他：米氮平（对伴有严重失眠的患者）、安非他酮（对伴有疲劳的患者）
+                            <br>• <strong>用药原则：</strong>
+                                &nbsp;&nbsp;• 医生会根据您的具体情况选择合适的药物
+                                &nbsp;&nbsp;• 从低剂量开始，逐渐调整到有效剂量
+                                &nbsp;&nbsp;• 通常需要2-4周才能看到明显效果
+                                &nbsp;&nbsp;• 即使症状改善，也需要持续用药至少6-12个月
+                                &nbsp;&nbsp;• 不要自行停药或调整剂量
+                        </li>
+                        <li><strong>心理治疗：</strong>
+                            <br>• <strong>认知行为疗法（CBT）：</strong>帮助识别和改变消极的思维模式和行为模式
+                            <br>• <strong>人际心理治疗（IPT）：</strong>改善人际关系，解决人际冲突
+                            <br>• <strong>心理动力学治疗：</strong>探索潜意识冲突，理解根本原因
+                            <br>• <strong>治疗频率：</strong>通常每周1-2次，持续数月到一年
+                        </li>
+                        <li><strong>物理治疗（必要时）：</strong>
+                            <br>• <strong>电休克疗法（ECT）：</strong>对于极重度、有自杀风险或药物治疗无效的患者，ECT是快速有效的选择
+                            <br>• <strong>重复经颅磁刺激：</strong>无创的物理治疗，适合不能耐受药物副作用的患者
+                            <br>• 这些治疗只在严格医疗监督下进行
+                        </li>
+                        <li><strong>住院治疗：</strong>
+                            <br>• 如果存在严重的自杀风险、无法自我照顾或家庭环境不利于康复，医生可能建议住院
+                            <br>• 住院可以提供24小时监护、结构化治疗环境和安全保护
+                            <br>• 住院不是"被关起来"，而是为了您的安全和快速康复
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>👥 社会支持系统</h4>
+                    <p>在重度抑郁的情况下，社会支持是康复的重要支撑：</p>
+                    <ul>
+                        <li><strong>家庭支持：</strong>
+                            <br>• 向家人坦诚您的状况，让他们了解您需要的支持
+                            <br>• 请家人协助您就医、服药、保持基本生活
+                            <br>• 让家人了解抑郁是疾病，不是"想不开"或"意志力薄弱"
+                            <br>• 家人的理解和陪伴是最好的支持
+                        </li>
+                        <li><strong>朋友支持：</strong>
+                            <br>• 与1-2个最信任的朋友保持联系
+                            <br>• 不要害怕表达你的感受和需要
+                            <br>• 朋友不需要"解决问题"，只需要"陪伴"
+                        </li>
+                        <li><strong>专业支持：</strong>
+                            <br>• 建立与治疗医生和咨询师的稳定治疗关系
+                            <br>• 定期复诊，及时反馈症状变化
+                            <br>• 加入医院或社区组织的支持小组
+                        </li>
+                        <li><strong>工作/学业安排：</strong>
+                            <br>• 根据医生建议，可能需要暂时停止工作或学业
+                            <br>• 与单位或学校沟通，申请病假或休学
+                            <br>• 健康第一，工作和学业可以稍后再处理
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>🌅 日常护理建议</h4>
+                    <p>在专业治疗的同时，以下日常护理可以辅助康复：</p>
+                    <ul>
+                        <li><strong>简化生活：</strong>
+                            <br>• 暂时放下所有不必要的责任和任务
+                            <br>• 只关注最基本的日常需求（吃饭、睡觉、就医）
+                            <br>• 不要强迫自己"振作起来"，接受当前的状态
+                        </li>
+                        <li><strong>基本作息：</strong>
+                            <br>• 尽量在固定时间睡觉和起床，即使睡眠质量不好
+                            <br>• 保持床铺整洁，创造舒适的睡眠环境
+                            <br>• 睡前避免刺激物，尝试温水泡脚
+                        </li>
+                        <li><strong>简单营养：</strong>
+                            <br>• 保持基本的营养摄入，哪怕食欲不好
+                            <br>• 少食多餐，选择容易消化的食物
+                            <br>• 多喝水，避免酒精
+                        </li>
+                        <li><strong>温和活动：</strong>
+                            <br>• 如果有动力，可以每天短时间散步（10-15分钟）
+                            <br>• 如果没有动力，不要强迫自己，休息也是治疗的一部分
+                            <br>• 阳光对情绪有益，如果可能，每天晒晒太阳
+                        </li>
+                        <li><strong>安全环境：</strong>
+                            <br>• 移除家中的危险物品
+                            <br>• 让家人或朋友定期确认您的安全
+                            <br>• 保存危机干预热线的电话
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="detailed-suggestion">
+                    <h4>📞 危机干预资源</h4>
+                    <p>如果您感到绝望或有自伤想法，请立即寻求帮助：</p>
+                    <ul>
+                        <li><strong>全国心理援助热线：</strong>010-82951332、400-161-9995（24小时）</li>
+                        <li><strong>北京心理危机研究与干预中心：</strong>010-82951332</li>
+                        <li><strong>上海市心理援助热线：</strong>021-962525</li>
+                        <li><strong>广州市心理援助热线：</strong>020-81899120</li>
+                        <li><strong>深圳市心理援助热线：</strong>0755-25629459</li>
+                        <li><strong>医院急诊：</strong>如果您有立即的自伤计划，请直接前往最近的医院急诊科</li>
+                        <li><strong>110/120：</strong>在紧急情况下，可以拨打急救电话</li>
+                        <li><strong>告诉信任的人：</strong>不要独自承担，告诉您的家人、朋友或医生您的感受</li>
+                    </ul>
+                    <p><strong>请记住：</strong>寻求帮助不是软弱，而是勇气。抑郁是可以治疗的，您并不孤单，专业的帮助会让您走出困境。</p>
+                </div>
+            `;
+            return html;
+        }
+
+        // 生成分级应对方案
+        function generateActionPlan(score) {
+            const levelInfo = getDepressionLevel(score);
+            const tags = getUserTags();
+            const isTeenager = tags.includes('teenager');
+
+            // 青少年特殊处理
+            if (isTeenager) {
+                if (levelInfo.level === 'normal') {
+                    return generateTeenNormalPlan();
+                } else if (levelInfo.level === 'mild') {
+                    return generateTeenMildPlan();
+                } else if (levelInfo.level === 'moderate') {
+                    return generateTeenModeratePlan();
+                } else {
+                    return generateTeenSeverePlan();
+                }
+            }
+
+            const plans = {
+                normal: `您的情绪状态处于正常范围，这是一个很好的起点。建议您：
+
+1. **保持当前的健康习惯**：继续维持规律的作息、均衡的饮食、适度的运动，这些都是心理健康的基础。
+
+2. **建立自我保健意识**：定期进行心理健康自我评估，关注自己的情绪变化。可以每月进行一次自我反思，识别压力源和情绪触发因素。
+
+3. **培养心理韧性**：学习简单的压力管理技巧，如深呼吸、正念冥想、时间管理等。这些技巧可以帮助您在未来面对挑战时保持心理平衡。
+
+4. **维护社会支持系统**：保持与家人、朋友的良好关系，定期社交。良好的社会关系是心理健康的重要保护因素。
+
+5. **保持学习和成长**：培养兴趣爱好，学习新技能，保持对生活的好奇心和热情。这有助于提升自我效能感和生活满意度。
+
+6. **定期复评**：建议每3-6个月进行一次心理健康自评，及时了解自己的心理状态变化。如果发现情绪有持续下降的趋势，可以提前采取干预措施。`,
+
+                mild: `您目前存在轻度抑郁倾向，这是一个需要关注但可以改善的状态。建议您采取以下分级应对方案：
+
+1. **自我调节为主（2-4周观察期）**：
+   - 调整作息：建立固定的睡眠时间表，确保每天7-8小时睡眠
+   - 增加运动：每周3-4次有氧运动，每次30分钟
+   - 改善饮食：增加富含色氨酸、Omega-3、B族维生素的食物
+   - 情绪管理：练习4-7-8呼吸法、5感着陆技术、情绪日记等技巧
+   - 社交支持：主动与家人朋友联系，表达自己的感受
+
+2. **推荐心理自助资源**：
+   - 书籍：《伯恩斯新情绪疗法》、《当下的力量》、《蛤蟆先生去看心理医生》
+   - APP：潮汐（冥想）、Keep心理（情绪管理）、壹心理（心理测评）
+   - 线上课程：Coursera上的"心理学入门"、网易云课堂的"情绪管理课程"
+
+3. **2周后复评**：
+   - 如果症状明显改善：继续自我调节，每2周自评一次
+   - 如果症状无明显变化：考虑寻求专业心理咨询
+   - 如果症状加重：尽快前往医院精神科就诊
+
+4. **何时寻求专业帮助**：
+   - 自我调节2周后症状没有改善
+   - 症状开始影响工作、学习或人际关系
+   - 出现严重的睡眠问题或食欲改变
+   - 产生持续的自责、无价值感或绝望感
+
+5. **心理咨询选择**：
+   - 认知行为疗法（CBT）：对轻度抑郁有明确疗效
+   - 通常需要8-12次咨询，每周1次
+   - 可通过简单心理、壹心理等平台预约专业咨询师`,
+
+                // 青少年轻度抑郁应对方案
+                mild_teen: `你目前有一些不太好的感受，这是可以理解的，很多人都会这样。我们来一起看看怎么让自己感觉好一点：
+
+1. **先照顾好自己**：
+   - 睡个好觉：每天8-9小时，睡前少玩手机
+   - 吃点有营养的：蔬菜水果要多吃，奶茶炸鸡少一点
+   - 动起来：每天出去走走，跑跑步，打打球，运动真的能让心情变好
+
+2. **找人说说话**：
+   - 跟爸妈聊聊你的感受，他们可能比你想象的更能理解你
+   - 跟信任的朋友说一说，有时候说出来就会好很多
+   - 找学校的心理老师，他们就是来帮助你的
+
+3. **做一些让自己开心的事**：
+   - 听喜欢的音乐、追喜欢的剧、打喜欢的游戏（但要控制时间哦）
+   - 做自己喜欢的事，画画、写字、拍照、踢球……什么都行
+   - 接近大自然：去公园走走、晒晒太阳，对心情很有帮助
+
+4. **试着记录下来**：
+   - 每天睡前写3件让你开心或者感恩的小事
+   - 坚持2周，你会发现自己其实没有想象中那么糟
+
+5. **如果2周后还是不好**：
+   - 告诉爸爸妈妈，让他们带你去看心理老师或者心理医生
+   - 这不是软弱，寻求帮助是勇敢的表现
+   - 记住，你不需要一个人扛着
+
+6. **求助资源**：
+   - 📞 青少年心理热线：12355（24小时，有人接听）
+   - 可以预约学校的心理老师
+   - 爸爸妈妈是你最好的后盾
+
+小提示：有时候心情不好只是一时的，给自己一点时间，会好起来的。🌱`,
+
+                moderate: `您目前存在中度抑郁倾向，建议采取以下分级应对方案：
+
+1. **寻求专业心理咨询（优先推荐）**：
+   - 尽快预约专业的心理咨询师或心理治疗师
+   - 推荐认知行为疗法（CBT），对中度抑郁有明确疗效
+   - 通常需要12-16次咨询，每周1-2次
+   - 可选择线上或线下咨询，根据您的便利性决定
+
+2. **同时配合自我调节**：
+   - 严格执行作息调整：固定时间起床和睡觉，优化睡眠环境
+   - 规律运动：每周4-5次，每次30-45分钟中等强度运动
+   - 营养干预：增加关键营养素（色氨酸、Omega-3、B族、维生素D、镁）
+   - 情绪管理：每日练习正念冥想15-20分钟，学习认知重构技巧
+   - 社交支持：向家人朋友坦诚您的状况，寻求他们的理解和支持
+
+3. **考虑药物治疗**：
+   - 建议前往医院精神科就诊，由医生评估是否需要药物治疗
+   - 如果伴有严重的躯体症状（严重失眠、食欲严重下降），药物可能更有帮助
+   - 药物+心理治疗的联合方案通常效果最佳
+   - 药物必须在医生指导下使用，不要自行购买或停药
+
+4. **治疗预期**：
+   - 心理治疗通常在4-8周后开始看到明显改善
+   - 药物治疗通常需要2-4周起效
+   - 完整的治疗周期通常需要3-6个月
+   - 症状改善后，需要继续治疗一段时间以预防复发
+
+5. **何时需要就医**：
+   - 建议尽快（1-2周内）前往医院精神科就诊
+   - 医生会进行全面评估，制定个体化的治疗方案
+   - 如果您所在的地区有专业的精神卫生中心，优先选择
+
+6. **工作/学业安排**：
+   - 根据症状严重程度，可能需要暂时减少工作/学业负担
+   - 与单位或学校沟通，申请灵活安排
+   - 健康第一，工作和学业可以稍后处理`,
+
+                severe: `您目前存在重度抑郁倾向，这是一个需要立即专业干预的情况。请认真阅读以下应对方案：
+
+1. **强烈建议尽快就医**：
+   - 请在1周内（最好是几天内）前往正规医院的精神科或心理科就诊
+   - 优先选择三甲医院的精神科/心理科，或当地专业的精神卫生中心
+   - 如果可能，请一位信任的家人或朋友陪同您前往
+   - 医生会进行全面的评估和诊断，制定治疗方案
+
+2. **可能需要的治疗**：
+   - **药物治疗**：对于重度抑郁，药物治疗通常是必需的，可以快速缓解严重症状
+   - **心理治疗**：在症状缓解到一定程度后，配合心理治疗解决根本问题
+   - **必要时住院**：如果存在自杀风险或无法自我照顾，医生可能建议住院治疗
+   - **物理治疗**：在极少数情况下，医生可能会考虑电休克疗法（ECT）
+
+3. **危机干预**：
+   - 如果您有自伤或轻生的想法，请立即采取行动：
+     * 前往最近的医院急诊科
+     * 拨打心理危机干预热线：010-82951332、400-161-9995（24小时）
+     * 联系您信任的人，不要独自面对
+   - 将危机热线电话保存在手机中，随时可以拨打
+   - 移除家中的危险物品，确保环境安全
+
+4. **社会支持**：
+   - 向家人坦诚您的状况，让他们了解情况的严重性
+   - 请家人协助您就医、服药、保持基本生活
+   - 让1-2个最亲密的朋友知道您的情况，他们可以提供情感支持
+   - 不要害怕向他人求助，这表明您有勇气面对问题
+
+5. **暂时简化生活**：
+   - 暂时放下工作和学业，健康第一
+   - 只关注最基本的日常需求（吃饭、睡觉、就医）
+   - 不要强迫自己"振作起来"，接受您当前需要帮助的事实
+   - 让家人或朋友协助处理日常事务
+
+6. **治疗预期和希望**：
+   - 重度抑郁是可以治疗的，许多人都成功康复
+   - 现代医学有有效的治疗手段
+   - 治疗需要时间，请保持耐心
+   - 在专业帮助下，您完全可以走出低谷，重获健康
+
+7. **紧急联系方式**：
+   - 全国心理援助热线：010-82951332、400-161-9995
+   - 当地精神卫生中心或医院急诊科
+   - 110/120急救电话
+   - 您的家人、朋友或医生
+
+请记住，寻求专业帮助不是软弱，而是对自己负责的表现。您并不孤单，专业的帮助会让您走出困境。抑郁是可以治疗的，未来会变好。`
+            };
+
+            return plans[levelInfo.level];
+        }
+
+        // 生成温馨结语
+        function generateWarmConclusion(score) {
+            const levelInfo = getDepressionLevel(score);
+            const tags = getUserTags();
+            const isTeenager = tags.includes('teenager');
+
+            // 青少年版本
+            if (isTeenager) {
+                return generateTeenWarmConclusion(score, levelInfo);
+            }
+
+            if (levelInfo.level === 'normal') {
+                return `亲爱的朋友，看到您的测评结果处于正常范围，我们为您感到高兴。这说明您在情绪调节方面做得很好，能够较好地应对生活中的挑战。
+
+请继续保持这种积极的状态。生活总会有起伏，偶尔的低落是正常的，重要的是您有能力让自己重新站起来。保持规律的作息、适度的运动、良好的社交，这些简单的事情会为您的心理健康提供持续的保护。
+
+如果您未来遇到困难，记得这里有一份温暖的测评工具在等着您。照顾好自己，您值得拥有一个充满阳光和希望的人生。✨`;
+            } else if (levelInfo.level === 'mild') {
+                return `亲爱的朋友，感谢您勇敢地面对自己的情绪状态。轻度抑郁倾向虽然让人不适，但它也是一个提醒——提醒您该停下来照顾一下自己了。
+
+请记住，这不代表您"有问题"或"不够好"。在快节奏的现代生活中，感到疲惫和低落是很常见的体验。重要的是，您已经察觉到了这些信号，并且正在寻求了解和改善。
+
+按照建议进行自我调节，给自己一些时间和耐心。小步前进很重要，不需要一次性做出巨大改变。每天做一点积极的改变，比如早睡一点、多走几步路、和朋友聊聊天，这些小小的行动会慢慢积累成大的改变。
+
+如果2周后感觉没有改善，不要犹豫，寻求专业帮助。这不是软弱，而是智慧。专业的心理咨询师可以为您提供更有效的支持。
+
+请相信，这只是人生中的一个阶段，您有能力度过它。阳光总在风雨后，您一定能走出这片阴霾。✨`;
+            } else if (levelInfo.level === 'moderate') {
+                return `亲爱的朋友，看到您的测评结果，我们知道您可能正经历着一段艰难的时光。中度抑郁倾向带来的困扰是真实的，您的感受是合理的，请不要责怪自己。
+
+我们想告诉您：这不是您的错，也不代表您"软弱"或"失败"。抑郁是一种可以治疗的医学状况，就像感冒、发烧一样，需要正确的应对方式。您能主动进行测评，已经展现了很大的勇气和自我关怀的意识。
+
+现在最重要的是采取行动。请尽快寻求专业心理咨询师的帮助，他们会用专业的方法支持您。同时，按照建议调整生活方式，这些改变会为您的康复提供重要支持。
+
+治疗需要时间，可能会遇到挫折，但请不要放弃。许多人都曾走过这条道路，并且成功康复。您也可以做到。请给自己一些耐心和善意，您值得被好好对待。
+
+如果您感到绝望，请立即联系家人、朋友或拨打心理援助热线。您并不孤单，有人愿意帮助您。专业的帮助会让您走出低谷，重获希望和力量。
+
+相信自己，相信治疗，相信未来会变好。✨`;
+            } else {
+                return `亲爱的朋友，看到您的测评结果，我们非常关心您。重度抑郁倾向带来的痛苦是真实的，我们想让您知道：您并不孤单，这种状况是可以治疗的。
+
+首先，请深呼吸，然后认真听我们说：这**不是**您的错，这**不代表**您软弱或失败。抑郁是一种医学状况，就像糖尿病或高血压一样，需要专业的治疗。您正在经历的是一个可以治愈的疾病，而不是性格缺陷。
+
+请立即采取行动——尽快前往医院精神科就诊。专业的医生会为您提供全面评估和有效治疗。现代医学有成熟的方案，许多重度抑郁患者都成功康复，重新获得了健康和快乐的生活。您也可以做到。
+
+如果您有自伤或轻生的想法，请立即拨打心理危机干预热线（010-82951332、400-161-9995）或前往最近的医院急诊科。不要独自面对，告诉您的家人或朋友，让他们陪伴您。寻求帮助不是软弱，而是最勇敢的选择。
+
+治疗的路可能不会一帆风顺，可能会遇到挫折，但请不要放弃。即使现在看不到希望，希望依然存在。即使在最黑暗的时刻，黎明也会到来。
+
+您很重要，您的生命有价值。请给自己一个机会，让专业的帮助带您走出这片黑暗。无数人已经成功走过了这条路，您也可以。
+
+我们相信您，支持您。请一定照顾好自己。✨`;
+            }
+        }
+
+        // 渲染评分范围条
+        function renderScoreRange(score) {
+            // 计算标记位置 (25-100分映射到0-100%)
+            const markerPos = Math.min(Math.max(((score - 25) / 75) * 100, 5), 95);
+
+            const marker = document.getElementById('score-marker');
+            marker.style.left = markerPos + '%';
+
+            // 渲染图例
+            const legend = document.getElementById('range-legend');
+            const ranges = [
+                { label: '正常范围', range: '25-52分', color: '#6BA3A0' },
+                { label: '轻度抑郁', range: '53-62分', color: '#8BBFB8' },
+                { label: '中度抑郁', range: '63-72分', color: '#A8D4D0' },
+                { label: '重度抑郁', range: '73-100分', color: '#C5E4E2' }
+            ];
+
+            legend.innerHTML = '';
+            ranges.forEach(r => {
+                const div = document.createElement('div');
+                const isHighlight = (score < 53 && r.label === '正常范围') ||
+                    (score >= 53 && score < 63 && r.label === '轻度抑郁') ||
+                    (score >= 63 && score < 73 && r.label === '中度抑郁') ||
+                    (score >= 73 && r.label === '重度抑郁');
+
+                div.className = 'legend-item' + (isHighlight ? ' highlight' : '');
+                div.innerHTML = `<div class="legend-dot" style="background:${r.color}"></div><span>${r.label} ${r.range}</span>`;
+                legend.appendChild(div);
+            });
+        }
+
+        // 渲染雷达图
+        function renderRadarChart() {
+            const svg = document.getElementById('radar-chart');
+            const cx = 140, cy = 140, maxRadius = 100;
+            const dimensions = ['情绪', '躯体', '认知', '行为'];
+            const values = [
+                dimensionScores.emotion,
+                dimensionScores.physical,
+                dimensionScores.cognition,
+                dimensionScores.behavior
+            ];
+
+            // 绘制背景网格
+            let gridHtml = '';
+            [0.25, 0.5, 0.75, 1].forEach(r => {
+                const points = dimensions.map((_, i) => {
+                    const angle = (i * 90 - 90) * Math.PI / 180;
+                    return `${cx + maxRadius * r * Math.cos(angle)},${cy + maxRadius * r * Math.sin(angle)}`;
+                });
+                gridHtml += `<polygon points="${points.join(' ')}" fill="none" stroke="#E5E7EB" stroke-width="1"/>`;
+            });
+
+            // 绘制轴线
+            dimensions.forEach((_, i) => {
+                const angle = (i * 90 - 90) * Math.PI / 180;
+                const x = cx + maxRadius * Math.cos(angle);
+                const y = cy + maxRadius * Math.sin(angle);
+                gridHtml += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#E5E7EB" stroke-width="1"/>`;
+
+                // 标签
+                const labelX = cx + (maxRadius + 25) * Math.cos(angle);
+                const labelY = cy + (maxRadius + 25) * Math.sin(angle);
+                gridHtml += `<text x="${labelX}" y="${labelY}" text-anchor="middle" dominant-baseline="middle" fill="#6B7280" font-size="14">${dimensions[i]}</text>`;
+            });
+
+            // 绘制数据区域
+            const dataPoints = values.map((v, i) => {
+                const angle = (i * 90 - 90) * Math.PI / 180;
+                const r = (v / 100) * maxRadius;
+                return `${cx + r * Math.cos(angle)},${cy + r * Math.sin(angle)}`;
+            });
+
+            gridHtml += `<polygon points="${dataPoints.join(' ')}" fill="rgba(107, 163, 160, 0.3)" stroke="#6BA3A0" stroke-width="2"/>`;
+
+            // 绘制数据点
+            values.forEach((v, i) => {
+                const angle = (i * 90 - 90) * Math.PI / 180;
+                const r = (v / 100) * maxRadius;
+                const x = cx + r * Math.cos(angle);
+                const y = cy + r * Math.sin(angle);
+                gridHtml += `<circle cx="${x}" cy="${y}" r="6" fill="#6BA3A0"/>`;
+
+                // 数值标签
+                const labelX = cx + (maxRadius + 45) * Math.cos(angle);
+                const labelY = cy + (maxRadius + 45) * Math.sin(angle);
+                gridHtml += `<text x="${labelX}" y="${labelY}" text-anchor="middle" dominant-baseline="middle" fill="#6BA3A0" font-size="12" font-weight="600">${v}</text>`;
+            });
+
+            svg.innerHTML = gridHtml;
+        }
+
+        /* ============================================
+           页面切换
+        ============================================ */
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+
+        /* ============================================
+           事件绑定
+        ============================================ */
+        // 单选按钮点击
+        document.querySelectorAll('.radio-group').forEach(group => {
+            group.addEventListener('click', (e) => {
+                const option = e.target.closest('.radio-option');
+                if (!option) return;
+
+                // 取消同组其他选中
+                group.querySelectorAll('.radio-option').forEach(o => o.classList.remove('selected'));
+                option.classList.add('selected');
+
+                // 保存用户信息
+                const field = group.dataset.field;
+                const value = option.dataset.value;
+                userProfile[field] = value;
+
+                // 如果是年龄选择，切换职业和学历选项
+                if (field === 'age') {
+                    const isTeen = ['12-14', '15-17'].includes(value);
+                    
+                    // 切换职业选项
+                    const adultOcc = document.getElementById('occupation-adult-group');
+                    const teenOcc = document.getElementById('occupation-teen-group');
+                    if (adultOcc && teenOcc) {
+                        adultOcc.classList.toggle('hidden', isTeen);
+                        teenOcc.classList.toggle('hidden', !isTeen);
+                    }
+                    
+                    // 切换学历选项
+                    const adultEdu = document.getElementById('education-adult-group');
+                    const teenEdu = document.getElementById('education-teen-group');
+                    if (adultEdu && teenEdu) {
+                        adultEdu.classList.toggle('hidden', isTeen);
+                        teenEdu.classList.toggle('hidden', !isTeen);
+                    }
+                    
+                    // 青少年提示框
+                    const teenNotice = document.getElementById('teen-notice');
+                    if (teenNotice) {
+                        teenNotice.classList.toggle('hidden', !isTeen);
+                    }
+                    
+                    // 重置职业和学历选择
+                    if (isTeen) {
+                        userProfile.occupation = null;
+                        userProfile.education = null;
+                    } else {
+                        userProfile.occupation = null;
+                        userProfile.education = null;
+                    }
+                    checkFormComplete();
+                }
+
+                // 检查是否所有字段都已填写
+                checkFormComplete();
+            });
+        });
+
+        // 检查表单是否完整
+        function checkFormComplete() {
+            const allFilled = Object.values(userProfile).every(v => v !== null);
+            document.getElementById('btn-start').disabled = !allFilled;
+        }
+
+        // 开始测评
+        document.getElementById('btn-start').addEventListener('click', () => {
+            // 准备SDS核心题目（青少年可能需要替换部分题目）
+            let coreQuestions = [...SDS_CORE_QUESTIONS];
+            
+            // 青少年题目适配
+            const isTeenager = ['12-14', '15-17'].includes(userProfile.age);
+            const isYoungTeen = userProfile.age === '12-14';
+            
+            if (isTeenager) {
+                // 替换第6题（索引5）
+                coreQuestions[5] = { ...TEEN_REPLACEMENTS.s6_teen };
+            }
+            if (isYoungTeen) {
+                // 替换第18题（索引17）
+                coreQuestions[17] = { ...TEEN_REPLACEMENTS.s18_teen };
+            }
+
+            // 组合所有题目
+            const additional = selectAdditionalQuestions();
+            allQuestions = [...coreQuestions, ...additional];
+
+            // 打乱附加题顺序
+            const coreCount = coreQuestions.length;
+            const addStart = coreCount;
+            const addQuestions = allQuestions.slice(addStart);
+            const shuffledAdd = shuffleArray(addQuestions);
+
+            allQuestions = [...coreQuestions, ...shuffledAdd];
+
+            // 【安全检查】确保所有题目都有optionType字段
+            allQuestions.forEach(q => {
+                if (!q.optionType) {
+                    q.optionType = 'frequency'; // 默认使用频率选项
+                    console.warn(`题目 ${q.id} 缺少optionType，已默认设置为frequency`);
+                }
+            });
+
+            // 重置状态
+            currentIndex = 0;
+            answers = {};
+            dimensionScores = { emotion: 0, physical: 0, cognition: 0, behavior: 0 };
+
+            console.log('测评开始，共', allQuestions.length, '道题目');
+            console.log('核心题:', coreQuestions.length, '道');
+            console.log('附加题:', allQuestions.length - coreQuestions.length, '道');
+
+            showPage('page-question');
+            renderQuestion();
+        });
+
+        // 重新测评
+        function restartTest() {
+            userProfile = { gender: null, age: null, occupation: null, education: null };
+            currentIndex = 0;
+            answers = {};
+
+            // 重置表单
+            document.querySelectorAll('.radio-option').forEach(o => o.classList.remove('selected'));
+            document.getElementById('btn-start').disabled = true;
+
+            showPage('page-home');
+        }
+
+        // 页面加载完成
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('SDS测评工具已加载');
+        });
+        
+        /* ============================================
+           青少年专用函数
+        ============================================ */
+        
+        // 青少年精准定性
+        function generateTeenQualification(score, levelInfo, emotion, physical, cognition, behavior, isYoungTeen) {
+            const levelText = {
+                normal: '良好',
+                mild: '有些低落',
+                moderate: '不太好',
+                severe: '很不好'
+            };
+            
+            const descriptions = {
+                normal: `看到你的测评结果，你目前的情绪状态总体是不错的！这说明你能够比较好地应对生活中的各种事情，可能偶尔会有一些小情绪，但都是正常的。
+
+从各个维度来看，你的情绪管理能力不错，能以积极的心态面对生活；身体状态也挺好的，睡眠和食欲都正常；你对自己的认识比较客观，不会过度贬低自己；平时和朋友、同学的相处也比较愉快。
+
+继续保持这样的状态就好啦！记得保持规律的作息、多和朋友出去玩、做一些自己喜欢的事情。如果遇到困难，记得身边有很多人关心你。`,
+
+                mild: `根据你的测评结果，你最近可能感觉有点不太好，心情有点低落，对什么事情都提不起劲。不过别担心，这种感觉是可以改变的，很多人都会经历这样的阶段。
+
+从各个维度来看，你可能在情绪上有些波动，有时候会感到不开心；在身体上可能睡眠不太好或者食欲不太佳；有时候会想一些消极的事情，觉得自己不够好；和朋友相处的时候可能也觉得没那么开心了。
+
+但这些都是可以慢慢调整的。你愿意来做这个测评，本身就是一种很勇敢的表现。试试按照下面的建议做做看，如果2周后还是感觉不好，一定要告诉大人哦。`,
+
+                moderate: `根据你的测评结果，你最近可能感觉挺不好的，这让你有些难受吧。这种感觉可能已经持续了一段时间，影响到了你的学习和生活。
+
+从各个维度来看，你的情绪可能经常处于低落状态，感到焦虑或者空虚；身体上也可能出现了一些变化，比如睡不好、吃不下、感觉很累很累；脑子里可能总是转着一些消极的想法，觉得自己不够好、没什么希望；平时可能不太想和朋友玩了，也不太想做事情了。
+
+如果这些感觉已经持续2周以上，而且越来越严重，记得一定要告诉爸爸妈妈或者老师，让他们带你去看医生。这不是你的错，也不是你"想太多"，而是你需要一些帮助。`,
+
+                severe: `看到你的测评结果，我们很担心你。你现在可能正在经历非常痛苦的感觉，这种痛苦是真实的，请相信你不是一个人。
+
+从你的回答来看，你可能经常感到非常难过、绝望，觉得什么都没有意义；身体上可能非常疲惫，睡不好吃不下；脑子里可能充满了消极的想法，觉得自己一无是处，是个负担；可能已经不想和朋友玩了，也不想做任何事情了。
+
+我们想认真地告诉你：你现在的感受是真实的、痛苦的，但这一切是可以改变的。请一定要告诉身边的大人——爸爸妈妈、爷爷奶奶、老师、或者任何你信任的人。如果实在不知道怎么说，就把这个测评结果给他们看。也可以拨打12355青少年心理热线，那里有专业的人会帮助你。你很重要，你值得被帮助。`
+            };
+            
+            return descriptions[levelInfo.level];
+        }
+        
+        // 青少年温馨结语
+        function generateTeenWarmConclusion(score, levelInfo) {
+            if (levelInfo.level === 'normal') {
+                return `看到你的测评结果处于正常范围，真的很为你高兴！这说明你现在的状态挺好的，能够开心地生活、学习，和朋友相处得也不错。
+
+继续做你现在在做的事情就好啦：保持规律的作息，多和朋友们一起玩，做一些让自己开心的事情。如果偶尔有小情绪起伏，也不用担心，这是很正常的。
+
+记住，无论什么时候，如果你遇到困难，身边都有很多人愿意帮助你——爸爸妈妈、老师、朋友，都是你可以依靠的人。照顾好自己，你值得拥有一个快乐的青春！✨`;
+            } else if (levelInfo.level === 'mild') {
+                return `谢谢你勇敢地做了这个测评。你能迈出这一步，已经很棒了！
+
+最近可能确实有些不太好的感受，让你心烦或者低落。这种感觉确实不舒服，但好消息是，它是可以改变的。而且，你不是一个人在经历这些——很多青少年都会有类似的感受。
+
+给自己一点时间，试试上面的建议。如果2周后还是感觉不好，不要犹豫，告诉爸爸妈妈或者老师，让他们帮你寻找更多的支持。记住，寻求帮助是勇敢的表现，不是软弱哦。
+
+相信自己，一切都会好起来的！🌱`;
+            } else if (levelInfo.level === 'moderate') {
+                return `看到你的测评结果，我们知道你最近可能经历了一段不太好受的时光。你的感受是真实的、重要的，请不要觉得是自己"太矫情"或者"想太多"。
+
+你现在经历的是很多青少年都会遇到的困难时期。这不是你的错，也不是你不够好。青春期的情绪本来就会比较波动，加上学业压力、人际关系、家庭期望等，确实会让人喘不过气。
+
+请认真对待自己的感受，找一个合适的时间，把你的感受告诉爸爸妈妈或者其他信任的大人。你不需要一个人扛着，专业的帮助会让一切变得不一样。
+
+如果现在就有很难受的感觉，可以先拨打12355青少年心理热线，那里有专业的人会24小时守候在那里等你倾诉。你很重要，这个世界需要你。✨`;
+            } else {
+                return `亲爱的朋友，如果你正在经历非常痛苦的感觉，我们想先告诉你：你的感受很重要，你并不孤单，这种状况是可以改变的。
+
+你现在的痛苦是真实的，请不要压抑或者忽视它。如果有伤害自己的想法，请立刻告诉身边的人——爸爸妈妈、老师、朋友，任何人也好。如果不知道怎么说，就把这个测评结果给他们看。
+
+你也可以直接拨打12355青少年心理热线，那里有专业的人会24小时陪伴你、倾听你、帮助你。他们不是来评判你的，而是来支持你的。
+
+请给自己一个机会，让大人和专业人士来帮助你。你值得被爱，你值得被帮助，你值得拥有一个更好的明天。🌈`;
+            }
+        }
+        
+        // 青少年轻度应对方案
+        function generateTeenMildPlan() {
+            const tags = getUserTags();
+            const isYoungTeen = tags.includes('young_teen');
+            
+            let intro = '';
+            if (isYoungTeen) {
+                intro = `你最近可能感觉有点不太好，这是很多青少年都会有的经历。我们来一起想想办法，让自己感觉好一点。记住，你不需要一个人面对！\n\n`;
+            } else {
+                intro = `你最近可能感觉有点down，心情不太好。这是很常见的，很多人都会经历。别担心，我们可以一起想办法。\n\n`;
+            }
+            
+            return intro + `1. **先照顾好自己的身体**：
+   • 睡个好觉：每天8-9小时，睡前少刷手机
+   • 好好吃饭：蔬菜水果要多吃哦，别总是吃垃圾食品
+   • 动起来：出去走走、跑跑步、打打球，运动真的能让心情变好
+
+2. **找人说说话**：
+   • 跟爸妈聊聊你的感受，他们可能比你想象的更能理解你
+   • 跟信任的朋友说一说，有时候说出来就会好很多
+   • 找学校的心理老师聊聊（学校一般都有心理老师的）
+
+3. **做一些让自己开心的事**：
+   • 听喜欢的音乐、追喜欢的剧、玩喜欢的游戏（但要控制时间）
+   • 做自己喜欢的事情，画画、拍照、运动……什么都行
+   • 去户外走走，晒晒太阳，对心情很有帮助
+
+4. **试着记录下来**：
+   • 每天睡前写3件让你开心或者感恩的小事
+   • 坚持一段时间，你会发现生活中其实有很多美好的事
+
+5. **2周后如果还是不好**：
+   • 告诉爸爸妈妈，让他们带你去看心理老师或心理医生
+   • 这真的不是软弱，勇敢地寻求帮助是成熟的表现
+
+📞 **求助热线**：12355（青少年心理援助热线，24小时有人接听）`;
+        }
+        
+        // 青少年中度应对方案
+        function generateTeenModeratePlan() {
+            return `看到你最近可能感觉挺不好的，我们想告诉你：你不是一个人。很多青少年都会经历这样一段困难的时期，但这不是你的错，也不是你"太脆弱"。
+
+请认真对待自己的感受，试试这样做：
+
+1. **最重要的一步：告诉身边的大人**
+   • 找一个合适的时间，认真地和爸爸妈妈谈谈
+   • 如果不知道怎么开口，就把这个测评结果给他们看
+   • 记住，这不是告状，而是让他们知道你需要帮助
+
+2. **看专业的心理老师或医生**
+   • 让爸爸妈妈预约学校的心理老师
+   • 或者去医院的心理科/精神科看看
+   • 专业的心理咨询真的很有帮助，不是"进去聊聊天"那么简单
+
+3. **同时照顾好自己**
+   • 尽量保持规律作息，虽然可能很难
+   • 吃点东西，哪怕没什么胃口
+   • 出去走走，晒晒太阳
+
+4. **别把自己关起来**
+   • 即使不想，也要试着和朋友保持联系
+   • 减少一个人待着的时间
+
+📞 **求助热线**：12355（青少年心理援助热线，24小时有人接听）
+
+记住，你不需要一个人扛着。寻求帮助是勇敢的表现，不是软弱！🌟`;
+        }
+        
+        // 青少年重度应对方案
+        function generateTeenSeverePlan() {
+            return `亲爱的朋友，如果你现在感到非常难受，我们想先告诉你：你的感受是真实的，你并不孤单，请相信这一切是可以改变的。
+
+我们非常认真地希望你做以下事情：
+
+1. **立刻告诉身边的人**
+   • 找到爸爸妈妈、爷爷奶奶、老师，或者任何你信任的大人
+   • 把你的感受告诉他们，不要独自承受
+   • 如果不知道怎么说，就给他们看这个测评结果
+
+2. **如果你觉得说不出口**
+   • 拨打12355青少年心理热线（24小时）
+   • 那里有专业的哥哥姐姐会陪你说话、听你倾诉
+   • 他们不会评判你，只是想帮助你
+
+3. **如果，你有伤害自己的想法**
+   • 请立刻拨打12355或者去最近的医院急诊
+   • 告诉爸爸妈妈你需要他们的帮助
+   • 记住，你的生命很珍贵，这个世界需要你
+
+4. **关于看医生**
+   • 让爸爸妈妈带你去医院的心理科或精神科
+   • 医生会帮助你，他们会用专业的方法让你感觉好起来
+   • 这就像感冒了要看医生一样，是很正常的事情
+
+📞 **紧急求助**：12355（青少年心理援助热线，24小时）
+
+你很重要，你值得被帮助，你值得拥有一个美好的未来。请给自己一个机会，让别人来帮助你。🌈`;
+        }
+        
+        // 青少年正常状态建议
+        function generateTeenNormalPlan() {
+            return `你的状态很不错哦！继续保持就好啦！
+
+建议：
+• 保持规律的作息和饮食
+• 多和朋友一起玩，保持社交
+• 做自己喜欢的事情，让自己开心
+• 如果有烦恼，记得和身边的人说
+
+记住，无论什么时候，身边都有爱你的人。好好享受你的青春吧！🌟`;
+        }
+    </script>
+
+
+</body></html>
